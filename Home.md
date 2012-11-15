@@ -10,12 +10,22 @@ Read this stuff first, so you have some idea of what your code is actually *doin
 Contrary to popular belief, programming languages are not everything. They all do more or less the same thing, and most of the popular ones are derived from C and have very similar syntax and constructs. Knowing a particular language is far less important than knowing the common concepts and vocabulary used to describe how all languages work, so that you can learn new ones as they become fashionable, useful to your project, or are just interesting to you.
 At the very least try doing a few tutorials of different languages and take note of the commonalities and differences between them. This is much more valuable than deciding "I am going to be a python programmer" or shackling yourself to a particular language.
 * [Introduction to JavaScript](http://eloquentjavascript.net/contents.html)
+* [C for embedded systems](http://www.esacademy.com/en/library/classes/generic-classes/c-for-embedded-systems-part-1-introduction.html) - Strongly recommended. Watch this.
 * [Official python tutorial](http://docs.python.org/2/tutorial/)
 * [Introduction to C](http://computer.howstuffworks.com/c1.htm/printable)
 * [The art of assembly language programming](http://cs.smith.edu/~thiebaut/ArtOfAssembly/artofasm.html)
 * [Learn you a haskell for great good](http://learnyouahaskell.com/chapters)
 * [Beginning perl](http://ofps.oreilly.com/titles/9781118013847/whatapostrophes_perlquestion_mark.html)
 * [Tour of Go](http://tour.golang.org/)
+
+### Further Reading
+Being a good software engineer is more than just learning some skills. Staying up to date with libraries, operating systems, hardware, security and smart people is a requirement. Here's some recommended freqently-updated sites:
+* [Mischa Spiegelmock Institute of News](http://news.int80.biz) - A collection of excellent RSS feeds about technology updated every few minutes. Make this your homepage.
+* [A List Apart](http://alistapart.com/) - Articles by bad-ass designers on creating good user experiences, web design best practices, and how to work with designers.
+* [Linux Weekly News](http://lwn.net/) - This site has tons and tons of articles on development, security, open source communities and linux kernel development, updated weekly. I pay to read the latest articles and it's 100% worth it.
+* [Slashdot](http://slashdot.org) - Sometimes really retarded, but a mostly outstanding feed of the latest technology developments. Sorta like google news for big dorks. 
+* [Khan Academy](http://www.khanacademy.org/) - Pretty much the most amazing thing on the internet. Free learning on anything you want to know.
+
 
 ### Conceptual Overviews
 There is a huge amount of existing tools and ideas which modern software is built on. You would do well to dig deeper into some of these.
