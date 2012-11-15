@@ -17,7 +17,7 @@ At the very least try doing a few tutorials of different languages and take note
 
 ### Conceptual Overviews
 There is a huge amount of existing tools and ideas which modern software is built on. You would do well to dig deeper into some of these.
-* [http://www.airs.com/blog/archives/38](How linkers work) - strongly recommended reading. Try incrementing the URL to find the rest of the guide.
+* [How linkers work](http://www.airs.com/blog/archives/38) - strongly recommended reading. Try incrementing the URL to find the rest of the guide.
 * [Introduction to databases](http://code.google.com/edu/tools101/mysql.html)
 * [An example of a well-constructed C library](https://git.kernel.org/?p=linux/kernel/git/kay/libabc.git;a=tree)
 * [The architecture of open source applications](http://www.aosabook.org/en/)
