@@ -17,12 +17,14 @@ At the very least try doing a few tutorials of different languages and take note
 
 ### Conceptual Overviews
 There is a huge amount of existing tools and ideas which modern software is built on. You would do well to dig deeper into some of these.
+* [http://www.airs.com/blog/archives/38](How linkers work) - strongly recommended reading. Try incrementing the URL to find the rest of the guide.
 * [Introduction to databases](http://code.google.com/edu/tools101/mysql.html)
 * [An example of a well-constructed C library](https://git.kernel.org/?p=linux/kernel/git/kay/libabc.git;a=tree)
 * [The architecture of open source applications](http://www.aosabook.org/en/)
 * [Perl/C mechanics](http://world.std.com/~swmcd/steven/perl/pm/xs/modules/modules.html)
 
 ### Web
+* [How web browsers work](http://www.html5rocks.com/en/tutorials/internals/howbrowserswork/?ModPagespeed=noscript)
 * [Getting started with jQuery](http://docs.jquery.com/Tutorials:Getting_Started_with_jQuery)
 * [Recent articles on web design](http://www.alistapart.com/articles/summer-reading-issue/)
 * [Pyramid, a python web framework](http://docs.pylonsproject.org/projects/pyramid/en/1.4-branch/index.html)
