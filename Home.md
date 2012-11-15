@@ -1,8 +1,10 @@
 Creating software is a discipline with many facets and areas of specialization. Learning to program is a good start, but not the only thing you need to be familiar with. 
 
 ### Important Background
+Read this stuff first, so you have some idea of what your code is actually *doing*. This information is not directly applicable, but is important for a solid understanding of the connection between the abstract concepts you deal with and the underlying technology you are manipulating.
 * [How computers work](https://gist.github.com/746263)
 * [How the internet works](HowTheInternetWorks)
+* [How a software program works](HowSoftwareWorks)
 
 ### Language Tutorials
 Contrary to popular belief, programming languages are not everything. They all do more or less the same thing, and most of the popular ones are derived from C and have very similar syntax and constructs. Knowing a particular language is far less important than knowing the common concepts and vocabulary used to describe how all languages work, so that you can learn new ones as they become fashionable, useful to your project, or are just interesting to you.
