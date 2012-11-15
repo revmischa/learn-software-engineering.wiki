@@ -10,6 +10,18 @@ At the very least try doing a few tutorials of different languages and take note
 * [Introduction to JavaScript](http://eloquentjavascript.net/contents.html)
 * [Official python tutorial](http://docs.python.org/2/tutorial/)
 * [Introduction to C](http://computer.howstuffworks.com/c1.htm/printable)
+* [The art of assembly language programming](http://cs.smith.edu/~thiebaut/ArtOfAssembly/artofasm.html)
 * [Learn you a haskell for great good](http://learnyouahaskell.com/chapters)
 * [Beginning perl](http://ofps.oreilly.com/titles/9781118013847/whatapostrophes_perlquestion_mark.html)
 * [Tour of Go](http://tour.golang.org/)
+
+### Conceptual Overviews
+There is a huge amount of existing tools and ideas which modern software is built on. You would do well to dig deeper into some of these.
+* [An example of a well-constructed C library](https://git.kernel.org/?p=linux/kernel/git/kay/libabc.git;a=tree)
+* [The architecture of open source applications](http://www.aosabook.org/en/)
+* [Perl/C mechanics](http://world.std.com/~swmcd/steven/perl/pm/xs/modules/modules.html)
+
+### Web
+* [Getting started with jQuery](http://docs.jquery.com/Tutorials:Getting_Started_with_jQuery)
+* [Recent articles on web design](http://www.alistapart.com/articles/summer-reading-issue/)
+* [WebGL tutorial, for doing 3d graphics with JavaScript](http://learningwebgl.com/blog/?p=28)
