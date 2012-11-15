@@ -11,6 +11,7 @@ Contrary to popular belief, programming languages are not everything. They all d
 At the very least try doing a few tutorials of different languages and take note of the commonalities and differences between them. This is much more valuable than deciding "I am going to be a python programmer" or shackling yourself to a particular language.
 * [Introduction to JavaScript](http://eloquentjavascript.net/contents.html)
 * [C for embedded systems](http://www.esacademy.com/en/library/classes/generic-classes/c-for-embedded-systems-part-1-introduction.html) - Strongly recommended. Watch this.
+* [Pointer fun with Binky](http://www.cs.stanford.edu/cslibrary/PointerFunCBig.avi) - Pointers are always a confusing subject for beginners, so our clay pal Binky explains them in a handy video.
 * [Official python tutorial](http://docs.python.org/2/tutorial/)
 * [Introduction to C](http://computer.howstuffworks.com/c1.htm/printable)
 * [The art of assembly language programming](http://cs.smith.edu/~thiebaut/ArtOfAssembly/artofasm.html)
