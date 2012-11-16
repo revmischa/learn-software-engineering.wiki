@@ -9,15 +9,16 @@ Read this stuff first, so you have some idea of what your code is actually *doin
 ### Language Tutorials
 Contrary to popular belief, programming languages are not everything. They all do more or less the same thing, and most of the popular ones are derived from C and have very similar syntax and constructs. Knowing a particular language is far less important than knowing the common concepts and vocabulary used to describe how all languages work, so that you can learn new ones as they become fashionable, useful to your project, or are just interesting to you.
 At the very least try doing a few tutorials of different languages and take note of the commonalities and differences between them. This is much more valuable than deciding "I am going to be a python programmer" or shackling yourself to a particular language.
-* [Introduction to JavaScript](http://eloquentjavascript.net/contents.html)
-* [C for embedded systems](http://www.esacademy.com/en/library/classes/generic-classes/c-for-embedded-systems-part-1-introduction.html) - Strongly recommended. Watch this.
+* [Introduction to JavaScript](http://eloquentjavascript.net/contents.html) - JavaScript for absolute beginners.
+* [Node.js for beginners](http://www.nodebeginner.org/#javascript-and-nodejs) - node.js is a way to create powerful applications and webapps using JavaScript. It is fairly hip at the moment.
+* [C for embedded systems](http://www.esacademy.com/en/library/classes/generic-classes/c-for-embedded-systems-part-1-introduction.html) - Strongly recommended.
 * [Pointer fun with Binky](http://www.cs.stanford.edu/cslibrary/PointerFunCBig.avi) - Pointers are always a confusing subject for beginners, so our clay pal Binky explains them in a handy video.
-* [Official python tutorial](http://docs.python.org/2/tutorial/)
+* [Official python tutorial](http://docs.python.org/2/tutorial/) - Introduction to the basics of python.
 * [Introduction to C](http://computer.howstuffworks.com/c1.htm/printable)
-* [The art of assembly language programming](http://cs.smith.edu/~thiebaut/ArtOfAssembly/artofasm.html)
-* [Learn you a haskell for great good](http://learnyouahaskell.com/chapters)
-* [Beginning perl](http://ofps.oreilly.com/titles/9781118013847/whatapostrophes_perlquestion_mark.html)
-* [Tour of Go](http://tour.golang.org/)
+* [The art of assembly language programming](http://cs.smith.edu/~thiebaut/ArtOfAssembly/artofasm.html) - Assembly is the least practical but most important language to be familiar with, because it is eventually what all higher-level programs end up as. You do not need to be good at writing assembly, but it is extremely important to have a basic familiarity with the concepts.
+* [Learn you a haskell for great good](http://learnyouahaskell.com/chapters) - This is a fun and painless intro into a "functional" programming language, haskell. Take a little time to fuck with the guided tutorial, and you'll be a better person for it.
+* [Beginning perl](http://ofps.oreilly.com/titles/9781118013847/whatapostrophes_perlquestion_mark.html) - Perl is one of the most useful tools for creating small programs to automate all sorts of tasks, as well as modern and bad-ass applications. Has a bit of a learning curve, but it pays off enormously.
+* [Tour of Go](http://tour.golang.org/) - Go is one of the most interesting and well thought-out modern languages to come along lately. It's backed by Google and one of the most respected original UNIX dudes, but it is a very interesting and powerful project run by the open-source community.
 
 ### Further Reading
 Being a good software engineer is more than just learning some skills. Staying up to date with libraries, operating systems, hardware, security and smart people is a requirement. Here's some recommended freqently-updated sites:
