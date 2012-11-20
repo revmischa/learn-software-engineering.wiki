@@ -1,4 +1,4 @@
-## Table of contents `article_lookup_table`
+## Table of contents / `article_lookup_table`
 * [Introduction](The-Rundown) - Welcome
 * [Background](Background) - Basic literacy
 * [Languages](Background) - Assorted computer language tutorials and information
