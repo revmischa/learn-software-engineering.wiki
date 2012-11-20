@@ -1,4 +1,5 @@
 ### Rants
+* [Larry Ellison (CEO of Oracle) on cloud computing](http://youtu.be/rmrxN3GWHpM?t=45m17s) - I watch this daily to give me strength
 * [Nouns in the Kingdom of Java](http://steve-yegge.blogspot.com/2006/03/execution-in-kingdom-of-nouns.html) - Java conventions vs. functional languages
 * [Rails is a ghetto](RailsIsAGhetto) - Famous Ruby developer's rant, now deleted but saved for posterity.
 * [PHP, a fractal of bad design](http://me.veekun.com/blog/2012/04/09/php-a-fractal-of-bad-design/) - Why PHP sucks big time
