@@ -8,7 +8,7 @@ IP defines how packets of data are encoded and transmitted across a network. An 
 * Protocol: specifies format of the inner payload envelope, usually TCP or UDP.
 * Payload: the contents of the envelope.
 There are two versions of IP in use, IPv4 and IPv6. The main difference is that IPv6 is new and has support for longer addresses (since we've run out of IPv4 addresses), but is not widely supported yet.  
-IP addresses are managed hierarchically, with the [IANA] (http://www.iana.org/)(Internet Assigned Numbers Authority) at the top. IANA allocates ranges of IP addresses to various regional authorities such as [ARIN](http://arin.net) (American Registry for Internet Numbers), which then allocates smaller ranges to ISPs in the region.
+IP addresses are managed hierarchically, with the [IANA](http://www.iana.org/) (Internet Assigned Numbers Authority) at the top. IANA allocates ranges of IP addresses to various regional authorities such as [ARIN](http://arin.net) (American Registry for Internet Numbers), which then allocates smaller ranges to ISPs in the region.
 
 ### Link and physical layer
 When data is transmitted across a network, it is actually wrapped up in a series of envelopes, like an onion or matroshka dolls.
