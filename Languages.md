@@ -39,3 +39,6 @@ Go is one of the most interesting and well thought-out modern languages to come 
 ### PHP
 PHP does one thing and it does it sorta well: building small-scale web applications.
 * [Official PHP tutorial](http://php.net/manual/en/tutorial.php)
+
+### Java
+Java is terrible and you probably shouldn't use it. 
