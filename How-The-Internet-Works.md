@@ -25,7 +25,7 @@ A MAC (media access control) address is similar to an IP address, but it is used
 ### ARP
 There is a simple protocol called the Address Resolution Protocol (ARP) which lets machines on a network send a broadcast to find out what machine has a given IP address and map it to its MAC address. Say 10.0.0.1 wants to send an packet to 10.0.0.2:
 * 10.0.0.1 broadcasts an ARP packet: "Who is 10.0.0.2? Tell 10.0.0.1"
-* 10.0.0.2 sees the broadcast and replies with a reverse ARP packet: "I am 10.0.0.2, my MAC address is 40:6c:8f:25:f1:c9"
+* 10.0.0.2 sees the broadcast and replies with a reverse ARP packet: "I am 10.0.0.2, my MAC address is 40:6c:8f:25:f1:c9"  
 Simple enough. Now 10.0.0.1 can send packets to 10.0.0.2 via ethernet, because it knows what destination MAC to use.
 
 ### TCP/UDP
