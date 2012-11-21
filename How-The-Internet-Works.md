@@ -11,12 +11,14 @@ There are two versions of IP in use, IPv4 and IPv6. The main difference is that 
 
 ### Link layer
 When data is transmitted across a network, it is actually wrapped up in a series of envelopes, like an onion or matroshka dolls/
-The outer layer is the "link layer", which is the physical transmission protocol. Usually ethernet or wireless ethernet, this is managed by network interface hardware and splits data to be transmitted up into "frames", with a ![frame header](http://blogs.msdn.com/cfs-filesystemfile.ashx/__key/communityserver-components-postattachments/00-00-60-73-31/ethernet_5F00_frame.gif) describing its contents:
+The outer layer is the "link layer", which is the physical transmission protocol. Usually ethernet or wireless ethernet, this is managed by network interface hardware and splits data to be transmitted up into "frames", with a frame header describing its contents:
 * Destination MAC address
 * Source MAC address
 * Type (IPv4/IPv6/ARP/RARP)
 * Payload
 * CRC (cyclic redundancy check, to verify that the data was uncorrupted in transit)
+
+!(http://blogs.msdn.com/cfs-filesystemfile.ashx/__key/communityserver-components-postattachments/00-00-60-73-31/ethernet_5F00_frame.gif)
 
 A MAC (media access control) address is similar to an IP address, but it is used for routing frames between hardware devices. Every ethernet interface has a unique MAC address burned into it, the idea being that each device on a local network can identify itself for purposes of sending frames between each other.  
 There is a simple protocol called the Address Resolution Protocol (ARP) which lets machines on a network send a broadcast to find out what machine has a given IP address and map it to its MAC address. Say 10.0.0.1 wants to send an packet to 10.0.0.2:
