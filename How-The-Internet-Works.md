@@ -45,6 +45,9 @@ Aside from letting you create persistant connections between machines, TCP also 
 
 UDP is similar in that it allows datagrams to be sent to a particular port, but it does not have the overhead of connection handshaking or retransmission, which makes it more efficient but less reliable. It is mostly used for real-time applications where data loss is not a major concern, such as IP telephony, audio or video streaming, and video games.  
 
+## DNS
+The domain name system is used to translate domain names into IP addresses. See this [helpful illustration](https://encyclopediadramatica.se/DNS_Comic/Original) for more details.
+
 ## OSI layers
 A more technical term for the various envelopes encapsulating data packets is the Open System Interconnection model.  
 ![OSI layers](http://christodonte.com/wp-content/uploads/2008/11/osimodel.gif)
