@@ -21,12 +21,14 @@ The outer layer is the physical layer, which is the term given to the hardware a
 ![frame header](http://blogs.msdn.com/cfs-filesystemfile.ashx/__key/communityserver-components-postattachments/00-00-60-73-31/ethernet_5F00_frame.gif)
 
 A MAC (media access control) address is similar to an IP address, but it is used for routing frames between hardware devices. Every ethernet interface has a unique MAC address burned into it, the idea being that each device on a local network can identify itself for purposes of sending frames between each other.  
+
+### ARP
 There is a simple protocol called the Address Resolution Protocol (ARP) which lets machines on a network send a broadcast to find out what machine has a given IP address and map it to its MAC address. Say 10.0.0.1 wants to send an packet to 10.0.0.2:
 * 10.0.0.1 broadcasts an ARP packet: "Who is 10.0.0.2? Tell 10.0.0.1"
 * 10.0.0.2 sees the broadcast and replies with a reverse ARP packet: "I am 10.0.0.2, my MAC address is 40:6c:8f:25:f1:c9"
 Simple enough. Now 10.0.0.1 can send packets to 10.0.0.2 via ethernet, because it knows what destination MAC to use.
 
-## TCP/UDP
+### TCP/UDP
 So when we send a packet of data, it is usually an IP datagram inside of an ethernet frame. What's inside the IP datagram? Probably TCP or UDP.  
 TCP stands for transmission control protocol, and it describes how two computers can set up a "connection" between them, on a specific [port number](http://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers) and reliably send and receive data. The port corresponds to an application protocol, allowing multiple applications to share the same IP address for different services.  
 For example, a server on the internet may be listening for TCP connections on port 80 (HTTP, the world wide web), 443 (HTTPS), 25 (email), 22 (SSH), and many more besides.  
@@ -45,9 +47,9 @@ Aside from letting you create persistant connections between machines, TCP also 
 
 UDP is similar in that it allows datagrams to be sent to a particular port, but it does not have the overhead of connection handshaking or retransmission, which makes it more efficient but less reliable. It is mostly used for real-time applications where data loss is not a major concern, such as IP telephony, audio or video streaming, and video games.  
 
-## DNS
+### DNS
 The domain name system is used to translate domain names into IP addresses. See this [helpful illustration](https://encyclopediadramatica.se/DNS_Comic/Original) for more details.
 
-## OSI layers
+### OSI layers
 A more technical term for the various envelopes encapsulating data packets is the Open System Interconnection model.  
 ![OSI layers](http://christodonte.com/wp-content/uploads/2008/11/osimodel.gif)
