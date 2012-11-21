@@ -30,11 +30,14 @@ So when we send a packet of data, it is usually an IP datagram inside of an ethe
 TCP stands for transmission control protocol, and it describes how two computers can set up a "connection" between them, on a specific [port number](http://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers) and reliably send and receive data. The port corresponds to an application protocol, allowing multiple applications to share the same IP address for different services.  
 For example, a server on the internet may be listening for TCP connections on port 80 (HTTP, the world wide web), 443 (HTTPS), 25 (email), 22 (SSH), and many more besides.  
 When you load up google.com in your web browser this is what your computer does:
+* Locates the MAC address of its internet gateway with ARP (this step is usually skipped because the ARP response is cached for some time)
 * Queries its DNS server for the IP address of google.com (74.125.225.100)
-* Attempts to open a TCP connection by sending a TCP packet to port 80 on 74.125.225.100 with the SYN flag set
+* Attempts to open a TCP connection by sending a TCP packet to port 80 on 74.125.225.100 with the SYN flag set. The IP destination header is set to 74.125.225.100, but the ethernet destination is set to your internet gateway MAC address
+* Your internet gateway (your DSL modem, cable modem, etc) receives the datagram, strips off the ethernet frame header, encapsulates it in its own link-layer envelope and shoots it off to your ISP
+* Your ISP routes the packet on to its destination using a complex system of routing known as BGP which we're not going to talk about right now
 * 74.125.225.100 responds with a SYN-ACK, letting your operating system know that it can continue with the connection
 * You then reply with an ACK, and now a TCP connection exists between you and google.com on port 80
-* At this point a application-level protocol (HTTP) is used to transfer the contents of the web page, as well as images, CSS and JavaScript files. 
+* At this point a application-level protocol (HTTP) is used to reliably transfer the contents of the web page via TCP
 * The connection is then closed
 
 Aside from letting you create persistant connections between machines, TCP also does its best to guarantee delivery of packets. If a suitable reply from the destination is not received when a packet is sent, it will be automatically retransmitted.  
