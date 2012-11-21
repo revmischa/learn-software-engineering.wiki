@@ -1,5 +1,5 @@
 ### Language Tutorials
-Contrary to popular belief, programming languages are not everything. They all do more or less the same thing, and most of the popular ones are derived from C and have very similar syntax and constructs. Knowing a particular language is far less important than knowing the common concepts and vocabulary used to describe how all languages work, so that you can learn new ones as they become fashionable, useful to your project, or are just interesting to you.
+Contrary to popular belief, programming languages are not everything. They all do more or less the same thing, and most of the popular ones are derived from C and have very similar syntax and constructs. Knowing a particular language is far less important than knowing the common concepts and vocabulary used to describe how all languages work, so that you can learn new ones as they become fashionable, useful to your project, or are just interesting to you.  
 At the very least try doing a few tutorials of different languages and take note of the commonalities and differences between them. This is much more valuable than deciding "I am going to be a python programmer" or shackling yourself to a particular language.
 
 ### C
@@ -29,7 +29,7 @@ Assembly is the least practical but most important language to be familiar with,
 ### Perl
 Perl is a rather old programming language originally developed for parsing text and automating tasks, but it has grown into a quite powerful and respectable environment. It has a bad rap because it used to be used heavily before it had matured and proper coding standards were developed, which makes old-timers hate on it because they associate it with poorly-written unreadable programs.  
 Besides being fast, powerful and flexible, it has one of the biggest communities of user-contributed modules ([CPAN](https://metacpan.org/)). CPAN is a massive repository of incredibly useful pre-written code that you can glue together to make anything you want in a shockingly short amount of time.  
-The official perl motto is "there is more than one way to do it". It has a steeper learning curve than most scripting languages, but it can pay off enormously,
+The official perl motto is "there is more than one way to do it". It has a steeper learning curve than most scripting languages, but it can pay off enormously.
 * [Beginning perl](http://ofps.oreilly.com/titles/9781118013847/whatapostrophes_perlquestion_mark.html)
 
 ### Go
