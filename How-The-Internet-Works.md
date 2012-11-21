@@ -1,0 +1,41 @@
+### What is the internet, anyway?
+The internet is a global network of devices that implement a protocol known as the [Internet Protocol](http://en.wikipedia.org/wiki/Internet_Protocol) (IP). While it is possible to form small, disconnected private networks using IP only the planet-wide network is "the" internet.  
+
+### Okay, what is IP?
+IP defines how packets of data are encoded and transmitted across a network. An IP packet is like an envelope of data; it has a source address, destination address, protocol and payload (among other things).
+* Source address: IP address of the device which sent this packet.
+* Destination: IP address of the recipient. Your internet provider, recipient's provider and everything in between is responsible for finding an efficient route for your packet to travel. This is another can of worms.
+* Protocol: specifies format of the inner payload envelope, usually TCP or UDP.
+* Payload: the contents of the envelope.
+There are two versions of IP in use, IPv4 and IPv6. The main difference is that IPv6 is new and has support for longer addresses (since we've run out of IPv4 addresses), but is not widely supported yet.
+
+### Link layer
+When data is transmitted across a network, it is actually wrapped up in a series of envelopes, like an onion or matroshka dolls/
+The outer layer is the "link layer", which is the physical transmission protocol. Usually ethernet or wireless ethernet, this is managed by network interface hardware and splits data to be transmitted up into "frames", with a ![frame header](http://blogs.msdn.com/cfs-filesystemfile.ashx/__key/communityserver-components-postattachments/00-00-60-73-31/ethernet_5F00_frame.gif) describing its contents:
+* Destination MAC address
+* Source MAC address
+* Type (IPv4/IPv6/ARP/RARP)
+* Payload
+* CRC (cyclic redundancy check, to verify that the data was uncorrupted in transit)
+
+A MAC (media access control) address is similar to an IP address, but it is used for routing frames between hardware devices. Every ethernet interface has a unique MAC address burned into it, the idea being that each device on a local network can identify itself for purposes of sending frames between each other.  
+There is a simple protocol called the Address Resolution Protocol (ARP) which lets machines on a network send a broadcast to find out what machine has a given IP address and map it to its MAC address. Say 10.0.0.1 wants to send an packet to 10.0.0.2:
+* 10.0.0.1 broadcasts an ARP packet: "Who is 10.0.0.2? Tell 10.0.0.1"
+* 10.0.0.2 sees the broadcast and replies with a reverse ARP packet: "I am 10.0.0.2, my MAC address is 40:6c:8f:25:f1:c9"
+Simple enough. Now 10.0.0.1 can send packets to 10.0.0.2 via ethernet, because it knows what destination MAC to use.
+
+## TCP/UDP
+So when we send a packet of data, it is usually an IP datagram inside of an ethernet frame. What's inside the IP datagram? Probably TCP or UDP.  
+TCP stands for transmission control protocol, and it describes how two computers can set up a "connection" between them, on a specific [port number](http://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers) and reliably send and receive data. The port corresponds to an application protocol, allowing multiple applications to share the same IP address for different services.  
+For example, a server on the internet may be listening for TCP connections on port 80 (HTTP, the world wide web), 443 (HTTPS), 25 (email), 22 (SSH), and many more besides.  
+When you load up google.com in your web browser this is what your computer does:
+* Queries its DNS server for the IP address of google.com (74.125.225.100)
+* Attempts to open a TCP connection by sending a TCP packet to port 80 on 74.125.225.100 with the SYN flag set
+* 74.125.225.100 responds with a SYN-ACK, letting your operating system know that it can continue with the connection
+* You then reply with an ACK, and now a TCP connection exists between you and google.com on port 80
+* At this point a application-level protocol (HTTP) is used to transfer the contents of the web page, as well as images, CSS and JavaScript files. 
+* The connection is then closed
+
+Aside from letting you create persistant connections between machines, TCP also does its best to guarantee delivery of packets. If a suitable reply from the destination is not received when a packet is sent, it will be automatically retransmitted.  
+
+UDP is similar in that it allows datagrams to be sent to a particular port, but it does not have the overhead of connection handshaking or retransmission, which makes it more efficient but less reliable. It is mostly used for real-time applications where data loss is not a major concern, such as IP telephony, audio or video streaming, and video games.  
