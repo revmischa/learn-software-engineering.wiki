@@ -2,11 +2,6 @@
 Contrary to popular belief, programming languages are not everything. They all do more or less the same thing, and most of the popular ones are derived from C and have very similar syntax and constructs. Knowing a particular language is far less important than knowing the common concepts and vocabulary used to describe how all languages work, so that you can learn new ones as they become fashionable, useful to your project, or are just interesting to you.
 At the very least try doing a few tutorials of different languages and take note of the commonalities and differences between them. This is much more valuable than deciding "I am going to be a python programmer" or shackling yourself to a particular language.
 
-### JavaScript
-JavaScript is actually a pretty decent programming language that has evolved considerably. It's used both for making cool programs to run in web pages, as well as backend web application development (node.js).
-* [Introduction to JavaScript](http://eloquentjavascript.net/contents.html) - JavaScript for absolute beginners.
-* [Node.js for beginners](http://www.nodebeginner.org/#javascript-and-nodejs) - node.js is a way to create powerful applications and webapps using JavaScript. It is fairly hip at the moment.
-
 ### C
 C is the greatest programming language of all time. It gives you the perfect level of abstraction from the underlying hardware to make programs and libraries portable, but is still low-level and expressive enough to do serious work.  
 Basically all operating systems, web browsers, databases, high-performance server applications and games are written in C (or C++). Whenever someone creates a new useful library, it is probably written in C, and then bindings are created to make it usable from various higher-level languages.  
@@ -16,9 +11,13 @@ Every programmer should at least be familiar with C. It's the lingua franca of s
 * [Pointer fun with Binky](http://www.cs.stanford.edu/cslibrary/PointerFunCBig.avi) - Pointers are always a confusing subject for beginners, so our clay pal Binky explains them in a handy video.
 
 ### Python
-Python is a modern and straightforward programming language designed to remove a lot of the mystery and occult incantations found in many older languages. It's quite popular right now with novices and has a great deal of support, libraries and frameworks. It's designed to make it easy to write clear and readable code, arguably at the expense of elegance and flexibility.
+Python is a modern and straightforward programming language designed to remove a lot of the mystery and occult incantations found in many older languages. It's quite popular right now with novices and has a great deal of support, libraries and frameworks. It's designed to make it easy to write clear and readable code, arguably at the expense of elegance and flexibility. The unofficial python motto is "there is only one way to do it."
 * [Official python tutorial](http://docs.python.org/2/tutorial/) - Introduction to the basics of python.
-* ... need more stuff here
+
+### JavaScript
+JavaScript is actually a pretty decent programming language that has evolved considerably. It's used both for making cool programs to run in web pages, as well as backend web application development (node.js).
+* [Introduction to JavaScript](http://eloquentjavascript.net/contents.html) - JavaScript for absolute beginners.
+* [Node.js for beginners](http://www.nodebeginner.org/#javascript-and-nodejs) - node.js is a way to create powerful applications and webapps using JavaScript. It is fairly hip at the moment.
 
 ### Assembly
 Assembly is the least practical but most important language to be familiar with, because it is eventually what all higher-level programs end up as. You do not need to be good at writing assembly, but it is extremely important to have a basic familiarity with the concepts.
