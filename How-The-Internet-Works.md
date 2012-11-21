@@ -46,7 +46,7 @@ When you load up google.com in your web browser this is what your computer does:
 * At this point a application-level protocol (HTTP) is used to reliably transfer the contents of the web page via TCP
 * The connection is then closed
 
-![TCP header](http://www.erg.abdn.ac.uk/~gorry/eg3561/images/ip-header.gif)
+![TCP header](http://www.insecure.in/images/TCP-Header.png)
 
 Aside from letting you create persistant connections between machines, TCP also does its best to guarantee delivery of packets. If a suitable reply from the destination is not received when a packet is sent, it will be automatically retransmitted.  
 
