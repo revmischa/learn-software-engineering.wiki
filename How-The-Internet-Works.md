@@ -11,7 +11,7 @@ There are two versions of IP in use, IPv4 and IPv6. The main difference is that 
 
 ### Link and physical layer
 When data is transmitted across a network, it is actually wrapped up in a series of envelopes, like an onion or matroshka dolls.
-The outer layer is the physical layer, which is the term given to the hardware actually transmitting bits of data over wires, fiber optics or radio waves. Inside that is the link layer, usually ethernet or wireless ethernet. This is managed by network interface hardware and splits data to be transmitted up into "frames", with a frame header describing its contents:
+The outer layer is the physical layer, which is the term given to the hardware actually transmitting bits of data over wires, fiber optics or radio waves. Inside that is the data-link layer, usually ethernet or wireless ethernet. This is managed by network interface hardware and splits data to be transmitted up into "frames", with a frame header describing its contents:
 * Destination MAC address
 * Source MAC address
 * Type (IPv4/IPv6/ARP/RARP)
@@ -42,5 +42,5 @@ Aside from letting you create persistant connections between machines, TCP also 
 UDP is similar in that it allows datagrams to be sent to a particular port, but it does not have the overhead of connection handshaking or retransmission, which makes it more efficient but less reliable. It is mostly used for real-time applications where data loss is not a major concern, such as IP telephony, audio or video streaming, and video games.  
 
 ## OSI layers
-A more technical term for the various envelopes encapsulating data packets is the Open System Interconnection model, which has names for each possible layer.
+A more technical term for the various envelopes encapsulating data packets is the Open System Interconnection model.  
 ![OSI layers](http://christodonte.com/wp-content/uploads/2008/11/osimodel.gif)
