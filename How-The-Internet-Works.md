@@ -9,16 +9,15 @@ IP defines how packets of data are encoded and transmitted across a network. An 
 * Payload: the contents of the envelope.
 There are two versions of IP in use, IPv4 and IPv6. The main difference is that IPv6 is new and has support for longer addresses (since we've run out of IPv4 addresses), but is not widely supported yet.
 
-### Link layer
-When data is transmitted across a network, it is actually wrapped up in a series of envelopes, like an onion or matroshka dolls/
-The outer layer is the "link layer", which is the physical transmission protocol. Usually ethernet or wireless ethernet, this is managed by network interface hardware and splits data to be transmitted up into "frames", with a frame header describing its contents:
+### Link and physical layer
+When data is transmitted across a network, it is actually wrapped up in a series of envelopes, like an onion or matroshka dolls.
+The outer layer is the physical layer, which is the term given to the hardware actually transmitting bits of data over wires, fiber optics or radio waves. Inside that is the link layer, usually ethernet or wireless ethernet. This is managed by network interface hardware and splits data to be transmitted up into "frames", with a frame header describing its contents:
 * Destination MAC address
 * Source MAC address
 * Type (IPv4/IPv6/ARP/RARP)
 * Payload
 * CRC (cyclic redundancy check, to verify that the data was uncorrupted in transit)
-
-!(http://blogs.msdn.com/cfs-filesystemfile.ashx/__key/communityserver-components-postattachments/00-00-60-73-31/ethernet_5F00_frame.gif)
+![frame header](http://blogs.msdn.com/cfs-filesystemfile.ashx/__key/communityserver-components-postattachments/00-00-60-73-31/ethernet_5F00_frame.gif)
 
 A MAC (media access control) address is similar to an IP address, but it is used for routing frames between hardware devices. Every ethernet interface has a unique MAC address burned into it, the idea being that each device on a local network can identify itself for purposes of sending frames between each other.  
 There is a simple protocol called the Address Resolution Protocol (ARP) which lets machines on a network send a broadcast to find out what machine has a given IP address and map it to its MAC address. Say 10.0.0.1 wants to send an packet to 10.0.0.2:
@@ -41,3 +40,7 @@ When you load up google.com in your web browser this is what your computer does:
 Aside from letting you create persistant connections between machines, TCP also does its best to guarantee delivery of packets. If a suitable reply from the destination is not received when a packet is sent, it will be automatically retransmitted.  
 
 UDP is similar in that it allows datagrams to be sent to a particular port, but it does not have the overhead of connection handshaking or retransmission, which makes it more efficient but less reliable. It is mostly used for real-time applications where data loss is not a major concern, such as IP telephony, audio or video streaming, and video games.  
+
+## OSI layers
+A more technical term for the various envelopes encapsulating data packets is the Open System Interconnection model, which has names for each possible layer.
+![OSI layers](http://christodonte.com/wp-content/uploads/2008/11/osimodel.gif)
