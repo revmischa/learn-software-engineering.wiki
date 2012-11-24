@@ -7,3 +7,5 @@ There is a huge amount of existing tools and ideas which modern software is buil
 * [Perl/C mechanics](http://world.std.com/~swmcd/steven/perl/pm/xs/modules/modules.html) - One of the most interesting bits of documentation I've ever read. Explains in concrete details how C and Perl work together.
 * [Node.js background](http://debuggable.com/posts/understanding-node-js:4bd98440-45e4-4a9a-8ef7-0f7ecbdd56cb)
 * [Dependency injecetion](http://martinfowler.com/articles/injection.html)
+* [Linux From scratch](http://www.linuxfromscratch.org/lfs/view/stable/) - How to create a usable linux-based system
+* [Networking course](https://learningportal.juniper.net/juniper/user_activity_info.aspx?id=769)
