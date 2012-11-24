@@ -13,6 +13,7 @@ Every programmer should at least be familiar with C. It's the lingua franca of s
 ### Python
 Python is a modern and straightforward programming language designed to remove a lot of the mystery and occult incantations found in many older languages. It's quite popular right now with novices and has a great deal of support, libraries and frameworks. It's designed to make it easy to write clear and readable code, arguably at the expense of elegance and flexibility. The unofficial python motto is "there is only one way to do it."
 * [Official python tutorial](http://docs.python.org/2/tutorial/) - Introduction to the basics of python.
+* [Python code visualizer)(http://www.pythontutor.com/visualize.html) - Good tool for python beginners to get a better sense of what the machine is actually doing.
 
 ### JavaScript
 JavaScript is actually a pretty decent programming language that has evolved considerably. It's used both for making cool programs to run in web pages, as well as backend web application development (node.js).
