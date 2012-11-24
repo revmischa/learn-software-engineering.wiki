@@ -1,4 +1,4 @@
-### `article_lookup_table`
+### article_lookup_table
 1. [Introduction](wiki/The-Rundown) - The rundown on this whole "computers" thing and getting a job
 1. [Background](wiki/Background) - Basic literacy
 1. [Languages](wiki/Languages) - Assorted computer language tutorials and information
