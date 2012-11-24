@@ -1,4 +1,4 @@
-### "My job sucks, I want to get into this computer thing I keep hearing about and stack hella paper."
+### "I want to get into this computer thing I keep hearing about and stack hella paper."
 Recently a lot of folks have been coming to me for advice and information about getting into the tech industry, so I thought I should share some of my experience. 
 
 ### Motivation
@@ -20,7 +20,7 @@ As in many other professions, not just what you know, but who you know can play 
 
 ### What should I specialize in?
 There are lots of options! At the moment many people are doing web application programming, but it's definitely not the only sub-field you can get into.
-* System administration/devops - administration of UNIX systems and services may sound daunting, but it's usually not. These jobs are often available to people without much experience, can be super slack, pay well, and have plenty of opportunities to script or create software to automate tasks. Plus getting started is super easy.
+* System administration- administration of UNIX systems and services may sound daunting, but it's usually not. These jobs are often available to people without much experience, can be super slack, pay well, and have plenty of opportunities to script or create software to automate tasks. Plus getting started is super easy.
 * Frontend engineering/design - do you have any aesthetic sensibilities at all? Ever used photoshop? You could be useful! There are many specializations such as graphic design, web frontend implementation (CSS/HTML/JS), user interaction and usability, information architecture and more. There's lots of work available, and it can be easy to get into without much technical background.
 * QA - aka quality assurance. All programmers are lazy and sloppy, and anticipating the stupidity of your users is impossible. QA people are responsible for testing software to make sure it actually works right. It often involves some technical skills and can be thankless and not the best paying gig, but it's also not a bad way to get your foot in the door and see how the development process works first-hand.
 * Product management - managing a software project is a pretty interesting and difficult job, involving making design, QA, developers, operations and executives all place nice together and produce a usable product on a schedule. I'm not really sure how one becomes a product manager, but I don't think you need any specific skills.
