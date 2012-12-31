@@ -9,6 +9,7 @@ Every programmer should at least be familiar with C. It's the lingua franca of s
 * [Introduction to C](http://computer.howstuffworks.com/c1.htm/printable)
 * [C for embedded systems](http://www.esacademy.com/en/library/classes/generic-classes/c-for-embedded-systems-part-1-introduction.html) - Strongly recommended.
 * [Pointer fun with Binky](http://www.cs.stanford.edu/cslibrary/PointerFunCBig.avi) - Pointers are always a confusing subject for beginners, so our clay pal Binky explains them in a handy video.
+* [Introduction to C (Stanford Computer Science)](http://www.youtube.com/course?list=EC9D558D49CA734A02) - A fantastic introduction to C through assembly and memory management.
 
 ### Python
 Python is a modern and straightforward programming language designed to remove a lot of the mystery and occult incantations found in many older languages. It's quite popular right now with novices and has a great deal of support, libraries and frameworks. It's designed to make it easy to write clear and readable code, arguably at the expense of elegance and flexibility. The unofficial python motto is "there is only one way to do it."
