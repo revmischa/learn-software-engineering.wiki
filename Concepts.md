@@ -3,6 +3,7 @@ There is a huge amount of existing tools and ideas which modern software is buil
 * [A visual guide to version control](http://betterexplained.com/articles/a-visual-guide-to-version-control/) - Source code management (aka version control) is the highly necessary process of tracking changes to a codebase over time
 * [The SQL Zoo](http://sqlzoo.net/) - SQL the language used for interacting with databases. Databases are actually way cooler than you might think, and really fucking useful
 * [How linkers work](http://www.airs.com/blog/archives/38) - strongly recommended reading. (Try incrementing the URL to find the rest of the guide.)
+* [Data science and machine learning resources](http://conductrics.com/data-science-resources/) - Info on various data analysis topics
 * [Introduction to databases](http://code.google.com/edu/tools101/mysql.html) - MySQL basics.
 * [An example of a well-constructed C library](https://git.kernel.org/?p=linux/kernel/git/kay/libabc.git;a=tree) - How to properly distribute a C library.
 * [The architecture of open source applications](http://www.aosabook.org/en/) - See how lots of different large programs are structured, with lots of commentary. Highly illuminating.
