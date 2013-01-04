@@ -7,3 +7,6 @@ Read this stuff first, so you have some idea of what your code is actually *doin
 * [How a software program works](HowSoftwareWorks)
 * [Algorithms and data structures](http://interactivepython.org/courselib/static/pythonds/index.html)
 * [Getting started professionally](http://blog.pamelafox.org/2012/11/proving-your-worth-as-self-taught.html)
+
+### Stanford CS Course
+Stanford has a fantastic free online course on youtube covering basic computer science concepts. Watch this and you'll have a solid foundation on which to learn more. http://www.youtube.com/course?list=EC9D558D49CA734A02
