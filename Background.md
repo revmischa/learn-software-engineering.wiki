@@ -8,5 +8,11 @@ Read this stuff first, so you have some idea of what your code is actually *doin
 * [Algorithms and data structures](http://interactivepython.org/courselib/static/pythonds/index.html)
 * [Getting started professionally](http://blog.pamelafox.org/2012/11/proving-your-worth-as-self-taught.html)
 
+### Linux
+You should probably be using Linux for development. Most open-source software is designed for a UNIX-like environment (Linux, BSD or Mac OS X).
+* [Get VirtualBox](http://virtualbox.org) - This software lets you run a linux virtual machine alongside windows or OSX so that you don't have to replace your current OS or dual-boot.
+* [Install Mint Linux](http://linuxmint.com) - This is a friendly distribution of linux based off of the popular Ubuntu distro.
+* [Learn the command-line](http://learncodethehardway.org/cli/book/cli-crash-course.html) - This is non-optional. Learn it.
+
 ### Stanford CS Course
 Stanford has a fantastic free online course on youtube covering basic computer science concepts. http://www.youtube.com/course?list=EC9D558D49CA734A02
