@@ -1,4 +1,4 @@
-1. [Introduction](wiki/The-Rundown) - The rundown on this whole "computers" thing and getting a job
+1. [Introduction](wiki/The-Rundown) - The rundown
 1. [Background](wiki/Background) - Basic literacy
 1. [Languages](wiki/Languages) - Assorted computer language tutorials and information
 1. [The web](wiki/Web) - Information about web development
