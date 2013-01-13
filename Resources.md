@@ -5,5 +5,6 @@ Being a good software engineer is more than just learning some skills. Staying u
 * [Learning JavaScript](http://femgineer.com/2013/01/learning-javascript-resources-for-future-js-ninjas/) - Bunch of resources for anyone who wants to learn web frontend design and engineering.
 * [Learn to code](http://www.propublica.org/nerds/item/new-years-resolution-learn-to-code) - Articles for beginners on making web applications and more general useful info.
 * [Linux Weekly News](http://lwn.net/) - This site has tons and tons of articles on development, security, open source communities and linux kernel development, updated weekly. I pay to read the latest articles and it's 100% worth it.
+* [MOTHERFUCKER](http://programming-motherfucker.com/become.html) - PROGRAMMING, MOTHER-FUCKER.
 * [Slashdot](http://slashdot.org) - Sometimes really retarded, but a mostly outstanding feed of the latest technology developments. Sorta like google news for big dorks. 
 * [Khan Academy](http://www.khanacademy.org/) - Pretty much the most amazing thing on the internet. Free learning on anything you want to know.
