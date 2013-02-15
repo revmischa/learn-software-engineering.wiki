@@ -1,6 +1,7 @@
 ### Further Reading
 Being a good software engineer is more than just learning some skills. Staying up to date with libraries, operating systems, hardware, security and smart people is a requirement. Here's some recommended freqently-updated sites:
 * [Mischa Spiegelmock Institute of News](http://news.int80.biz) - A collection of excellent RSS feeds about technology updated every few minutes. Make this your homepage.
+* [http://heydesigner.com/](Hey Designer!) - Giant pile of excellent web designer resources and articles.
 * [A List Apart](http://alistapart.com/) - Articles by bad-ass designers on creating good user experiences, web design best practices, and how to work with designers.
 * [Learning JavaScript](http://femgineer.com/2013/01/learning-javascript-resources-for-future-js-ninjas/) - Bunch of resources for anyone who wants to learn web frontend design and engineering.
 * [Learn to code](http://www.propublica.org/nerds/item/new-years-resolution-learn-to-code) - Articles for beginners on making web applications and more general useful info.
