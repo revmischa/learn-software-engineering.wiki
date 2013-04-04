@@ -5,7 +5,7 @@ The longer a software project goes on, those "temporary" things begin to calcify
 ### AntiPatterns
 Antipatterns are the inverse of *Design Patterns*. Where no thought for design is in play, antipatterns emerge and introduce entropy into your project.
 * http://en.wikipedia.org/wiki/Anti-pattern
-* Book: [AntiPatterns: Refactoring Software, Architectures, and Projects in Crisis](http://www.amazon.com/AntiPatterns-Refactoring-Software-Architectures-Projects/dp/0471197130) is a quick read, and goes into detail about the topics listed in the WikiPedia link above. It's an excellent compliment to the Gang of Four's book.
+* Book: [AntiPatterns: Refactoring Software, Architectures, and Projects in Crisis](http://www.amazon.com/AntiPatterns-Refactoring-Software-Architectures-Projects/dp/0471197130) is a quick read, and goes into detail about the topics listed in the WikiPedia link above. It's an excellent complement to the Gang of Four's book.
 * Book: The Gang of Four's [Design Patterns](http://en.wikipedia.org/wiki/Design_Patterns) is a tedious read and goes into painstakingly intimate detail of abstract design concepts. If you are a programmer you must read this exactly once.
 
 ### Making use of acquired code
