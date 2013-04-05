@@ -5,7 +5,7 @@ The longer a software project goes on, those "temporary" things will begin to ca
 Here are resources for programmers and project managers alike for knowing when to tame your code beast, taming it, and *maximizing your profitability vector magnitude potentials 2.0*, all at the same time.
 
 ### AntiPatterns
-Antipatterns are the inverse of *Design Patterns*. Where no thought for design is in play, antipatterns emerge and introduce entropy into your project.
+Antipatterns are the inverse of *Design Patterns* and *Managerial Procedures*. Where no thought for design is in play, antipatterns emerge and introduce entropy into your project.
 * http://en.wikipedia.org/wiki/Anti-pattern a comprehensive list of antipatterns and some info about them.
 * [Technical debt](http://en.wikipedia.org/wiki/Technical_debt) is one of the many consequences of letting antipatterns roam free.
 * Book: [AntiPatterns: Refactoring Software, Architectures, and Projects in Crisis](http://www.amazon.com/AntiPatterns-Refactoring-Software-Architectures-Projects/dp/0471197130) is a quick read, and goes into detail about the topics listed in the Wikipedia link above. It's an excellent complement to the Gang of Four's book.
