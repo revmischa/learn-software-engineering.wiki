@@ -15,4 +15,4 @@ Antipatterns are the inverse of *Design Patterns*. Where no thought for design i
 * http://www.teehanlax.com/story/medium/
 
 ### Making use of acquired code
-* Book: [Confessions of a Used Program Salesman](http://www.amazon.com/Confessions-Used-Program-Salesman-Tracz/dp/0201633698) is a little dated but relevant nonetheless. Horror stories from being a "used car salesman" of software, and exactly *how* modularity and documentation increase profits.
+* Book: [Confessions of a Used Program Salesman](http://www.amazon.com/Confessions-Used-Program-Salesman-Tracz/dp/0201633698) is a little dated but relevant nonetheless. Horror stories from being a "used car salesman" of software, and exactly *how* modularity and documentation increase profits and cohesion.
