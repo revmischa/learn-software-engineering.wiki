@@ -8,5 +8,6 @@
 * [Google webfonts](http://www.google.com/webfonts) - Lots of cool fonts you can embed in your website.
 * [DOM reference](https://developer.mozilla.org/en-US/docs/Gecko_DOM_Reference) - JavaScript reference for manipulating the DOM. Bookmark this.
 * [Core JS reference](https://developer.mozilla.org/en-US/docs/JavaScript/Reference) - JavaScript language reference. Bookmark this.
+* [Multiplayer Pong web game tutorial](http://www.gamedev.net/page/resources/_/technical/game-programming/multiplayer-pong-with-go-websockets-and-webgl-r3112) - How to make a multiplayer game of Pong using JavaScript and THREE.js and Go
 * [Pyramid, a python web framework](http://docs.pylonsproject.org/projects/pyramid/en/1.4-branch/index.html)
 * [WebGL tutorial, for doing 3d graphics with JavaScript](http://learningwebgl.com/blog/?p=28)
