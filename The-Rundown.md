@@ -27,5 +27,6 @@ There are lots of options! At the moment many people are doing web application p
 * Software Engineer - A little of everything mentioned above, plus software design and implementation. This is a challenging discipline, but also immensely fun and useful. Once you gain a bit of skill at telling computers what to do, you are limited only by your imagination. Common topics/applications are databases, web applications, games, embedded systems (hardware), systems programming, security, networking, and business applications. A lot of this is much more fun than it sounds.
 
 ### What's next?
+More good advice: https://medium.com/learning-to-code/565fc9dcb329  
 I've started assembling useful resources from across the interwebs and a small bit of my own material as well, somewhat organized and annotated. If you're looking for a starting point to learn more, hit up the *☞* [wiki home page](Home) *☜*.  
 This wiki will be updated as I discover or write up new stuff, so be sure to bookmark it and check back from time to time.
