@@ -4,6 +4,7 @@ There is a huge amount of existing tools and ideas which modern software is buil
 * [The SQL Zoo](http://sqlzoo.net/) - SQL the language used for interacting with databases. Databases are actually way cooler than you might think, and really fucking useful
 * [How to fake a database design](http://blogs.perl.org/users/ovid/2013/07/how-to-fake-database-design.html) - Basics of designing a sane database schema
 * [How linkers work](http://www.airs.com/blog/archives/38) - strongly recommended reading. (Try incrementing the URL to find the rest of the guide.)
+* [How to implement a programming language, the modern way](http://www.stephendiehl.com/llvm/) - Implementing Haskell in LLVM, details how to create a frontend to a new language in a compiler. Highly important stuff to know about, even if you aren't planning on doing so yourself.
 * [Data science and machine learning resources](http://conductrics.com/data-science-resources/) - Info on various data analysis topics
 * [Introduction to databases](http://code.google.com/edu/tools101/mysql.html) - MySQL basics.
 * [An example of a well-constructed C library](https://git.kernel.org/?p=linux/kernel/git/kay/libabc.git;a=tree) - How to properly distribute a C library.
