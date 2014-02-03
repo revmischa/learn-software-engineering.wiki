@@ -16,4 +16,4 @@ You should probably be using linux for development. Most open-source software is
 
 ### Stanford CS Course
 Stanford has a fantastic free online course on youtube covering basic computer science concepts. http://www.youtube.com/course?list=EC9D558D49CA734A02  
-There is seriously no good reason for you to not watch this whole thing this instant if you plan on writing code. You don't even have to leave your bedroom and you can have a better, more solid understanding of software than most professional developers. Watch the whole thing right now.
+There is seriously no good reason for you to not watch this whole thing this instant if you plan on writing code. You don't even have to leave your bedroom and you can get a better, more solid understanding of software than most professional developers. Watch the whole thing right now.
