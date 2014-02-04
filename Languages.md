@@ -24,6 +24,7 @@ JavaScript is actually a pretty decent programming language that has evolved con
 * [Learning JS resources](http://femgineer.com/2013/01/learning-javascript-resources-for-future-js-ninjas/) - Resources on getting started with JavaScript and frontend design/engineering.
 * [JavaScript for cats](http://jsforcats.com/) - JavaScript for cats, and people who want a friendly introduction to programming.
 * [Node.js for beginners](http://www.nodebeginner.org/#javascript-and-nodejs) - node.js is a way to create powerful applications and webapps using JavaScript. It is fairly hip at the moment.
+* [Airbnb JS style guide](https://github.com/airbnb/javascript) - write beautiful JavaScript code.
 
 ### Assembly
 Assembly is the least practical but most important language to be familiar with, because it is eventually what all higher-level programs end up as. You do not need to be good at writing assembly, but it is extremely important to have a basic familiarity with the concepts.
