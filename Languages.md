@@ -3,7 +3,7 @@ Contrary to popular belief, programming languages are not everything. They all d
 At the very least try doing a few tutorials of different languages and take note of the commonalities and differences between them. This is much more valuable than deciding "I am going to be a python programmer" or shackling yourself to a particular language.
 
 ### C
-C is the greatest programming language of all time. It gives you the perfect level of abstraction from the underlying hardware to make programs and libraries portable, but is still low-level and expressive enough to do serious work.  
+C is the greatest programming language of all time. It gives you the perfect level of abstraction from the underlying hardware to make programs and libraries portable, but is still low-level and expressive enough to do serious work and give you enough control when you need it.  
 Basically all operating systems, web browsers, databases, high-performance server applications and games are written in C (or C++). Whenever someone creates a new useful library, it is probably written in C, and then bindings are created to make it usable from various higher-level languages.  
 Every programmer should at least be familiar with C. It's the lingua franca of software, and you will encounter it often.
 * [Introduction to C](http://computer.howstuffworks.com/c1.htm/printable)
