@@ -28,7 +28,7 @@ JavaScript is actually a pretty decent programming language that has evolved con
 
 ### Assembly
 Assembly is the least practical but most important language to be familiar with, because it is eventually what all higher-level programs end up as. You do not need to be good at writing assembly, but it is extremely important to have a basic familiarity with the concepts.
-* [The art of assembly language programming](http://cs.smith.edu/~thiebaut/ArtOfAssembly/artofasm.html)
+* [Introduction to modern Intel assembly](http://hackeradam17.com/2014/03/18/an-introduction-to-x86_64-assembly-language/)
 
 ### Haskell
 * [Learn you a haskell for great good](http://learnyouahaskell.com/chapters) - This is a fun and painless intro into a "functional" programming language, haskell. Take a little time to fuck with the guided tutorial, and you'll be a better person for it.
