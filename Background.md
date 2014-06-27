@@ -9,7 +9,7 @@ Read this stuff first, so you have some idea of what your code is actually *doin
 * [Getting started professionally](http://blog.pamelafox.org/2012/11/proving-your-worth-as-self-taught.html)
 
 ### Linux
-You should probably be using linux for development. Most open-source software is designed for a UNIX-like environment (Linux, Mac OS X, BSD) and virtually all hosting is done on linux.
+You should probably be using linux for development. Most open-source software is designed for a UNIX-like environment (Linux, Mac OS X, BSD) and virtually all hosting is done on linux. Yes some people are still using windows but we're going to pretend they don't exist. 
 * [Get VirtualBox](http://virtualbox.org) - This software lets you run a linux virtual machine alongside windows or OSX so that you don't have to replace your current OS or dual-boot.
 * [Install Mint Linux](http://linuxmint.com) - This is a friendly distribution of linux based off of the popular Ubuntu distro.
 * [Learn the command-line](http://learncodethehardway.org/cli/book/cli-crash-course.html) - This is non-optional. Learn it.
