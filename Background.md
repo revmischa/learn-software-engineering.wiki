@@ -10,8 +10,14 @@ Read this stuff first, so you have some idea of what your code is actually *doin
 
 ### Linux
 You should probably be using linux for development. Most open-source software is designed for a UNIX-like environment (Linux, Mac OS X, BSD) and virtually all hosting is done on linux. Yes some people are still using windows but we're going to pretend they don't exist. 
-* [Get VirtualBox](http://virtualbox.org) - This software lets you run a linux virtual machine alongside windows or OSX so that you don't have to replace your current OS or dual-boot.
-* [Install Mint Linux](http://linuxmint.com) - This is a friendly distribution of linux based off of the popular Ubuntu distro.
+I've set up a shared linux virtual machine you can use to play around with. It uses "vagrant" which is a system for automatically managing virtual machines. Follow these simple steps to get yourself a nice self-contained linux sandbox to play in: 
+* [Get Vagrant](http://vagrantup.com) - For automatically managing VirtualBox. Runs on Mac, Windows and OSX. 
+* [Get VirtualBox](https://www.virtualbox.org/wiki/Downloads) - This software lets you run a linux virtual machine alongside windows or OSX so that you don't have to replace your current OS or dual-boot. Download VirtualBox for your platform and the Oracle VM Extension Pack, and install the extension pack.
+* Make a GitHub account if you don't already have one.
+* [Set up git](https://help.github.com/articles/set-up-git) - The GitHub GUI client is pretty sweet.
+* Clone this repo. URL is: https://github.com/revmischa/learn-software-engineering.git
+* Boot up vagrant. Open a terminal in the learn-software-engineering directory and type `vagrant up`. If you have vagrant installed and the repo cloned and are in the correct directory, it should boot up your virtual machine.
+* To access your VM, type `vagrant ssh`. It should log you in and present you with a bash prompt.
 * [Learn the command-line](http://learncodethehardway.org/cli/book/cli-crash-course.html) - This is non-optional. Learn it.
 
 ### Stanford CS Course
