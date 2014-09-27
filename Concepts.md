@@ -1,5 +1,6 @@
 ### Conceptual Overviews
 There is a huge amount of existing tools and ideas which modern software is built on. You would do well to dig deeper into some of these.
+* [An intro to modern OpenGL](http://duriansoftware.com/joe/An-intro-to-modern-OpenGL.-Table-of-Contents.html) - This explains how modern 3d graphics work
 * [A visual guide to version control](http://betterexplained.com/articles/a-visual-guide-to-version-control/), [Why you should use rebase](http://randyfay.com/content/rebase-workflow-git) - Source code management (aka version control) is the highly necessary process of tracking changes to a codebase over time
 * [The SQL Zoo](http://sqlzoo.net/) - SQL the language used for interacting with databases. Databases are actually way cooler than you might think, and really fucking useful
 * [How to fake a database design](http://blogs.perl.org/users/ovid/2013/07/how-to-fake-database-design.html) - Basics of designing a sane database schema
