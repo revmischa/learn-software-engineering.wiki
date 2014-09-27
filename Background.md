@@ -17,7 +17,7 @@ I've set up a shared linux virtual machine you can use to play around with. It u
 * [Set up git](https://help.github.com/articles/set-up-git) - The GitHub GUI client is pretty sweet.
 * Clone this repo. URL is: https://github.com/revmischa/learn-software-engineering.git
 * Boot up vagrant. Open a terminal in the learn-software-engineering directory and type `vagrant up`. If you have vagrant installed and the repo cloned and are in the correct directory, it should boot up your virtual machine.
-* To access your VM, type `vagrant ssh`. It should log you in and present you with a bash prompt.
+* To access your VM, type `vagrant ssh`. It should log you in and present you with a bash prompt. If you're on windows you will need an SSH client, [Git command-line tools](http://git-scm.com/downloads) (not GitHub) will provide one. 
 * [Learn the command-line](http://learncodethehardway.org/cli/book/cli-crash-course.html) - This is non-optional. Learn it.
 
 ### Stanford CS Course
