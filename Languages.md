@@ -40,6 +40,7 @@ Besides being fast, powerful and flexible, it has one of the biggest communities
 The official perl motto is "there is more than one way to do it". It has a steeper learning curve than most scripting languages, but it can pay off enormously.
 * [Beginning perl](http://ofps.oreilly.com/titles/9781118013847/whatapostrophes_perlquestion_mark.html)
 * [Catalyst tutorial](https://metacpan.org/module/Catalyst::Manual::Tutorial::01_Intro) - Intro to building web applications
+
 ### Go
 Go is one of the most interesting and well thought-out modern languages to come along lately. It's backed by Google and one of the most respected original UNIX dudes, but it is a very interesting and powerful project run by the open-source community.
 * [Tour of Go](http://tour.golang.org/)
