@@ -21,7 +21,7 @@ I've set up a shared linux virtual machine you can use to play around with. It u
  * On OSX, open /Applications/Utilities/Terminal. To change to a directory type `cd ` (with the space) and drag the folder onto the terminal window to automatically insert the path, then press enter. ![Changing to a directory](http://i.imgur.com/Wk1LiU6.png?1)
 * Boot up vagrant. In the learn-software-engineering directory type `vagrant up`. If you have vagrant installed  
 and the repo cloned and are in the correct directory, it should boot up your virtual machine. ![Vagrant Up](http://i.imgur.com/ah53Zjw.png)
-* To access your VM, type `vagrant ssh`. It should log you in and present you with a bash prompt. 
+* To access your VM, type `vagrant ssh`. It should log you in and present you with a bash prompt. If it asks for a password, use "vagrant". 
  * If you're on windows you will need an SSH client -
   * You can [use PuTTY](http://stackoverflow.com/a/12789512)
   * Or the [Git command-line tools](http://git-scm.com/downloads) (not GitHub) will provide one. You must configure your environment to look for it: http://stackoverflow.com/a/13482763
