@@ -42,7 +42,7 @@ The official perl motto is "there is more than one way to do it". It has a steep
 * [Catalyst tutorial](https://metacpan.org/module/Catalyst::Manual::Tutorial::01_Intro) - Intro to building web applications
 
 ### Go
-Go is one of the most interesting and well thought-out modern languages to come along lately. It's backed by Google and one of the most respected original UNIX dudes, but it is a very interesting and powerful project run by the open-source community.
+Go is one of the most interesting and well thought-out modern languages to come along lately. It's backed by Google though it is a project run by the open-source community.
 * [Tour of Go](http://tour.golang.org/)
 
 ### PHP
