@@ -20,7 +20,9 @@ I've set up a shared linux virtual machine you can use to play around with. It u
  * On windows to get a terminal, hit windows-R and type "cmd". To change to a directory type `cd C:\path\to\learn-software-engineering`
  * On OSX, look in /Applications/Terminal. To change to a directory type `cd ` (with the space) and drag the folder onto the terminal window to automatically insert the path, then press enter
 * To access your VM, type `vagrant ssh`. It should log you in and present you with a bash prompt. 
- * If you're on windows you will need an SSH client, [Git command-line tools](http://git-scm.com/downloads) (not GitHub) will provide one. 
+ * If you're on windows you will need an SSH client -
+  * You can [use PuTTY](http://stackoverflow.com/a/12789512)
+  * Or the [Git command-line tools](http://git-scm.com/downloads) (not GitHub) will provide one. You must configure your environment to look for it: http://stackoverflow.com/a/13482763
 * [Learn the command-line](http://learncodethehardway.org/cli/book/cli-crash-course.html) - This is non-optional. Learn it.
 
 ### Stanford CS Course
