@@ -20,7 +20,7 @@ I've set up a shared linux virtual machine you can use to play around with. It u
  * On windows to get a terminal, hit windows-R and type "cmd". To change to a directory type `cd C:\path\to\learn-software-engineering`.
  * On OSX, open /Applications/Utilities/Terminal. To change to a directory type `cd ` (with the space) and drag the folder onto the terminal window to automatically insert the path, then press enter. ![Changing to a directory](http://i.imgur.com/Wk1LiU6.png?1)
 * Boot up vagrant. In the learn-software-engineering directory type `vagrant up`. If you have vagrant installed  
-and the repo cloned and are in the correct directory, it should boot up your virtual machine.
+and the repo cloned and are in the correct directory, it should boot up your virtual machine. ![Vagrant Up](http://i.imgur.com/ah53Zjw.png)
 * To access your VM, type `vagrant ssh`. It should log you in and present you with a bash prompt. 
  * If you're on windows you will need an SSH client -
   * You can [use PuTTY](http://stackoverflow.com/a/12789512)
