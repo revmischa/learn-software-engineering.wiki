@@ -25,6 +25,7 @@ and the repo cloned and are in the correct directory, it should boot up your vir
  * If you're on windows you will need an SSH client -
   * You can [use PuTTY](http://stackoverflow.com/a/12789512)
   * Or the [Git command-line tools](http://git-scm.com/downloads) (not GitHub) will provide one. You must configure your environment to look for it: http://stackoverflow.com/a/13482763
+* Once you're logged in to your vagrant VM, you should see the prompt: `-bash-4.1$`. Now you've got a shell open on a linux machine.
 * [Learn the command-line](http://learncodethehardway.org/cli/book/cli-crash-course.html) - This is non-optional. Learn it.
 
 ### Stanford CS Course
