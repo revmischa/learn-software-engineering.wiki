@@ -15,7 +15,6 @@ I've set up a shared linux virtual machine you can use to play around with. It u
 * [Get VirtualBox](https://www.virtualbox.org/wiki/Downloads) - This software lets you run a linux virtual machine alongside windows or OSX so that you don't have to replace your current OS or dual-boot. Download VirtualBox for your platform and the Oracle VM Extension Pack, and install the extension pack.
 * Make a GitHub account if you don't already have one.
 * [Set up git](https://help.github.com/articles/set-up-git) - The GitHub GUI client is pretty sweet.
-* Clone this repo. URL is: https://github.com/revmischa/learn-software-engineering.git
 * Clone this repository and execute "vagrant up" in a terminal in the project. A short demonstration of how to do that is here: https://www.youtube.com/watch?v=K0Rpb00gT7M
 * To access your VM, type `vagrant ssh`. It should log you in and present you with a bash prompt. If it asks for a password, use "vagrant". 
  * If you're on windows you will need an SSH client -
