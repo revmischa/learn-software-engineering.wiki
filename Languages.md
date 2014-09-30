@@ -33,6 +33,7 @@ Assembly is the least practical but most important language to be familiar with,
 
 ### Haskell
 * [Learn you a haskell for great good](http://learnyouahaskell.com/chapters) - This is a fun and painless intro into a "functional" programming language, haskell. Take a little time to fuck with the guided tutorial, and you'll be a better person for it.
+* [Real world haskell](http://book.realworldhaskell.org/read)
 
 ### Perl
 Perl is a rather old programming language originally developed for parsing text and automating tasks, but it has grown into a quite powerful and respectable environment. It has a bad rap because it used to be used heavily before it had matured and proper coding standards were developed, which makes old-timers hate on it because they associate it with poorly-written unreadable programs.  
