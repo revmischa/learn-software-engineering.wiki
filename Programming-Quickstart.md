@@ -1,6 +1,6 @@
 You wanna learn to program eh? Cool. Do as I say and you will be pleased with the final outcome, I promise.
 
-Do these things:
+### Do these things:
 1. Get a computer. They are useful.
 2. [Get a linux VM](https://github.com/revmischa/learn-software-engineering/wiki/Background#linux). Linux is written by developers, for developers. It rules.
 3. [Do some background reading](https://github.com/revmischa/learn-software-engineering/wiki/Background).
