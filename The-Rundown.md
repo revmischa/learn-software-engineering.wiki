@@ -28,5 +28,6 @@ There are lots of options! At the moment many people are doing web application p
 
 ### What's next?
 More good advice: https://medium.com/learning-to-code/565fc9dcb329  
+How to design software: http://www.ccs.neu.edu/home/matthias/HtDP2e/part_prologue.html  
 I've started assembling useful resources from across the interwebs and a small bit of my own material as well, somewhat organized and annotated. If you're looking for a starting point to learn more, hit up the *☞* [wiki home page](Home) *☜*.  
 This wiki will be updated as I discover or write up new stuff, so be sure to bookmark it and check back from time to time.
