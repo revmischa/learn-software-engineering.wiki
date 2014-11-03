@@ -2,31 +2,33 @@ When you are learning to program, the most useful thing to have is a goal that y
 If you can't think of anything you want to build, here are some project suggestions.
 
 ### Compile and run a basic C program
+* Read [Intro To C](http://computer.howstuffworks.com/c1.htm/printable)
 * Start with printing "Hello, World" (demo coming soon)
 * Ask the user for their name, and greet them with `printf()`
 * Create a "password" program
 * Create a calculator
 
 ### Start writing python
+* Do the [Python Tutorial](https://docs.python.org/2/tutorial/)
 * Print "Hello, world"
-* Write an HTTP client to make Slackbot talk
-* Write an IRC bot to sit in a Slack channel and respond to commands
+* Write an HTTP client to make [Slackbot](https://int80.slack.com/services/2921845183) talk
+* Write an [IRC bot](http://newcoder.io/~drafts/networks/intro/) to sit in a Slack channel and respond to commands ([Slack IRC gateway info](https://slack.zendesk.com/hc/en-us/articles/201727913-Connecting-to-Slack-over-IRC-and-XMPP))
 
 ### Create a webpage
-* Learn how to create an HTML skeleton
+* Learn how to create an [HTML skeleton](http://www.hongkiat.com/blog/building-html5-css-webpages/)
 * Apply styling with CSS
-* Include the Bootstrap framework
-* Add some JavaScript
-* Learn jQuery
+* Include the [Bootstrap](http://getbootstrap.com/getting-started/#template) framework
+* Add some [JavaScript](http://jsforcats.com/)
+* [Learn jQuery](http://learn.jquery.com/using-jquery-core/)
 
 ### Configure a Webserver
-* Install nginx on your linux vagrant VM
+* [Install nginx](http://nginx.org/en/docs/beginners_guide.html) on your linux vagrant VM
 * Configure nginx to serve up an HTML document
 
 ### Get comfortable with the linux command-line
-* Learn the CLI the hard way
+* [CLI crash course](http://learncodethehardway.org/cli/book/cli-crash-course.html)
 
-### Basic networking
+### Basic networking and administration
 * Set up a DHCP server on linux
 * Watch HTTP requests with Wireshark
 * Configure linux to be a router
