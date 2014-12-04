@@ -3,7 +3,7 @@ If you can't think of anything you want to build, here are some project suggesti
 
 ### Compile and run a basic C program
 * Read [Intro To C](http://computer.howstuffworks.com/c1.htm/printable)
-* Start with printing "Hello, World" (demo coming soon)
+* Start with printing "Hello, World" - [video tutorial](https://www.youtube.com/watch?v=EEBjtcTA9ao)
 * Ask the user for their name, and greet them with `printf()`
 * Create a "password" program
 * Create a calculator
