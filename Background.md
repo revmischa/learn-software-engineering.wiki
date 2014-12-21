@@ -23,9 +23,8 @@ I've set up a shared linux virtual machine you can use to play around with. It u
 * Once you're logged in to your vagrant VM, you should see the prompt: `-bash-4.1$`. Now you've got a shell open on a linux machine.
 * [Learn the command-line](http://learncodethehardway.org/cli/book/cli-crash-course.html) - This is non-optional. Learn it.
 
-### Stanford CS Course
-Stanford has a fantastic free online course on youtube covering basic computer science concepts. http://www.youtube.com/course?list=EC9D558D49CA734A02  
-There is seriously no good reason for you to not watch this whole thing this instant if you plan on writing code. You don't even have to leave your bedroom and you can get a better, more solid understanding of software than most professional developers. Watch the whole thing right now.
-
 ### Computing from the Bottom Up
 http://www.bottomupcs.com/ - An amazing resource covering the entire underlying system of computing for beginners. Goes from the lowest-level simple pieces up to more complex, explaining each layer of abstraction. A perfect way to get a proper feel for the way computer systems are put together. Written in plain English for people that know nothing about how software works.
+
+### What's next?
+I suggest learning the C programming language.
