@@ -27,4 +27,4 @@ I've set up a shared linux virtual machine you can use to play around with. It u
 http://www.bottomupcs.com/ - An amazing resource covering the entire underlying system of computing for beginners. Goes from the lowest-level simple pieces up to more complex, explaining each layer of abstraction. A perfect way to get a proper feel for the way computer systems are put together. Written in plain English for people that know nothing about how software works.
 
 ### What's next?
-I suggest learning the C programming language.
+I suggest learning the [C programming language](https://github.com/revmischa/learn-software-engineering/wiki/Languages#c).
