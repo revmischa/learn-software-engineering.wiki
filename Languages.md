@@ -12,6 +12,10 @@ Every programmer should at least be familiar with C. It's the lingua franca of s
 * [Introduction to C (Stanford Computer Science)](http://www.youtube.com/course?list=EC9D558D49CA734A02) - A fantastic introduction to C through assembly and memory management.
 * [History of C](http://cm.bell-labs.com/cm/cs/who/dmr/chist.html) - History of C by Dennis Ritchie
 
+### Stanford CS Course
+Stanford has a fantastic free online course on youtube covering basic computer science concepts. http://www.youtube.com/course?list=EC9D558D49CA734A02  
+Once you are somewhat familiar with C, your next task is to watch these lectures. There is seriously no good reason for you to not watch this whole thing this instant if you plan on writing code. You don't even have to leave your bedroom and you can get a better, more solid understanding of software than most professional developers. Watch the whole thing right now.
+
 ### Python
 Python is a modern and straightforward programming language designed to remove a lot of the mystery and occult incantations found in many older languages. It's quite popular right now with novices and has a great deal of support, libraries and frameworks. It's designed to make it easy to write clear and readable code, arguably at the expense of elegance and flexibility. The unofficial python motto is "there is only one way to do it."
 * [Think Python](http://www.greenteapress.com/thinkpython/html/index.html) - How to think like a computer scientist. Beats going to school I guess.
