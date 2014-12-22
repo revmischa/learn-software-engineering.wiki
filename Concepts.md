@@ -18,3 +18,4 @@ There is a huge amount of existing tools and ideas which modern software is buil
 * [Calling conventions](http://www.agner.org/optimize/calling_conventions.pdf) - How functions are called and organized on different platforms and compilers
 * [Sysenter Internals](http://resources.infosecinstitute.com/the-sysenter-instruction-internals) - System calls on Windows
 * [Networking course](https://learningportal.juniper.net/juniper/user_activity_info.aspx?id=769)
+* [Machine learning lectures](http://www.cs.cmu.edu/~tom/10701_sp11/lectures.shtml) - Carnegie Mellon course on machine learning, very enlightening and useful.
