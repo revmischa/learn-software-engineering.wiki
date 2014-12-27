@@ -11,3 +11,4 @@
 * [Multiplayer Pong web game tutorial](http://www.gamedev.net/page/resources/_/technical/game-programming/multiplayer-pong-with-go-websockets-and-webgl-r3112) - How to make a multiplayer game of Pong using JavaScript and THREE.js and Go
 * [Pyramid, a python web framework](http://docs.pylonsproject.org/projects/pyramid/en/1.4-branch/index.html)
 * [WebGL tutorial, for doing 3d graphics with JavaScript](http://learningwebgl.com/blog/?p=28)
+* [Web Components and good CSS design](www.youtube.com%2Fwatch%3Fv%3DQHxrr6Q82yI&v=3)
