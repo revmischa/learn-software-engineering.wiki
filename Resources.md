@@ -10,3 +10,4 @@ Being a good software engineer is more than just learning some skills. Staying u
 * [Slashdot](http://slashdot.org) - Sometimes really retarded, but a mostly outstanding feed of the latest technology developments. Sorta like google news for big dorks. 
 * [Khan Academy](http://www.khanacademy.org/) - Pretty much the most amazing thing on the internet. Free learning on anything you want to know.
 * Here is a quick interactive tutorial on Vim www.openvim.com/tutorial.html 
+* [Starting a new job](http://randsinrepose.com/archives/ninety-days/)
