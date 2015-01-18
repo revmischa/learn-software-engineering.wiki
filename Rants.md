@@ -7,6 +7,6 @@
 * [Rails is a ghetto](RailsIsAGhetto) - Famous Ruby developer's rant, now deleted but saved for posterity.
 * [PHP, a fractal of bad design](http://me.veekun.com/blog/2012/04/09/php-a-fractal-of-bad-design/) - Why PHP sucks big time
 * [Java EE Hello World](http://wiki.jetbrains.net/intellij/Developing_and_running_a_Java_EE_Hello_World_application) - Java's enterprise "Hello World" example. lols.
-* [Shutting the site down)[https://gist.github.com/anonymous/e028eacd8ce1dd8c21bd] - Killing your application
+* [Shutting the site down](https://gist.github.com/anonymous/e028eacd8ce1dd8c21bd) - Killing your application
 
 ![Command Reference](http://www.jerkcity.com/jerkcity5094.gif)
