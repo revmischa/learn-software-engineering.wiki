@@ -2,7 +2,7 @@
 * [Programming Sucks](http://stilldrinking.org/programming-sucks) - Humorous description of programming in general, for the layman
 * [Larry Ellison (CEO of Oracle) on cloud computing](http://youtu.be/rmrxN3GWHpM?t=45m17s) - I watch this daily to give me strength
 * [How to write unmaintainable code](http://thc.org/root/phun/unmaintain.html) - Learn how to not write code, or how to write code if you are a sociopath
-* [The UNIX hater's handbook](http://m.simson.net/ugh.pdf) - Hilarious book on retarded UNIX shit. A bit dated, but mostly still relevant
+* [The UNIX hater's handbook](http://web.mit.edu/~simsong/www/ugh.pdf) - Hilarious book on retarded UNIX shit. A bit dated, but mostly still relevant
 * [Nouns in the kingdom of java](http://steve-yegge.blogspot.com/2006/03/execution-in-kingdom-of-nouns.html) - Java conventions vs. functional languages
 * [Rails is a ghetto](RailsIsAGhetto) - Famous Ruby developer's rant, now deleted but saved for posterity.
 * [PHP, a fractal of bad design](http://me.veekun.com/blog/2012/04/09/php-a-fractal-of-bad-design/) - Why PHP sucks big time
