@@ -35,3 +35,5 @@ If you can't think of anything you want to build, here are some project suggesti
 * Configure linux to be a router
 * Set up a DNS server
 
+### Contribute to a project
+* [dancar](https://github.com/revmischa/dancar) - We're all learning how to build a modern service-based application with this example project. Come help out.
