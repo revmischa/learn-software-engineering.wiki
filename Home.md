@@ -3,7 +3,7 @@ Newbies: [click here](Quickstart) to get started.
 1. [Introduction](wiki/The-Rundown) - The rundown
 1. [Background](wiki/Background) - Basic literacy
 1. [Projects](wiki/Projects) - Set some goals
-1. [Getting Involved as a Total Beginner](https://github.com/revmischa/learn-software-engineering/wiki/Getting-Involved-as-a-Total-Beginner) - A quick motivator for beginning projects
+1. [Getting Involved as a Total Beginner](https://github.com/revmischa/learn-software-engineering/wiki/Getting-Involved-as-a-Total-Beginner) - A motivator for starting projects
 1. [Languages](wiki/Languages) - Assorted computer language tutorials and information
 1. [The web](wiki/Web) - Information about web development
 1. [Concepts](wiki/Concepts) - Subjects worth learning more about
