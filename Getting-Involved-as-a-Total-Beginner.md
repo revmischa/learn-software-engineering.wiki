@@ -14,6 +14,6 @@ That's fine. That's why Google exists. Asking questions is hard. You might end u
 * These terms are too esoteric for me to understand. Let's Google them.
 1. Flask > http://flask.pocoo.org/
 2. Python > I need to know what Python is. I should study this.
-3. [GIGANTIC CLUMP OF SQL CODE](https://github.com/revmischa/dancar/blob/master/schema.sql) > I have no idea what any of this means and I need to ask a question. If I can't condense the rest of the information into something I can ask Google, I can send Mischa or the Slack community a polite request to explain what the fuck is going on here. 
+3. [GIGANTIC CHUNK OF SQL CODE](https://github.com/revmischa/dancar/blob/master/schema.sql) > I have no idea what any of this means and I need to ask a question. If I can't condense the rest of the information into something I can ask Google, I can send the [Slack](https://github.com/revmischa/learn-software-engineering/wiki/Chat) community a polite request to explain what is going on here. 
 
 That's an abridged list of all the questions you're going to be asking while studying code. The majority of learning involves downloading utterly alien programs and poking them until they do something cool. You may break things, but any damage you do is always reparable. A large amount of learning to program is learning by rote until it sinks in enough that you can recognize familiar processes automatically. You just need to devote some time to it.
