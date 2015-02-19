@@ -14,6 +14,7 @@ There is a huge amount of existing tools and ideas which modern software is buil
 * [Node.js background](http://debuggable.com/posts/understanding-node-js:4bd98440-45e4-4a9a-8ef7-0f7ecbdd56cb)
 * [Dependency injecetion](http://martinfowler.com/articles/injection.html)
 * [Linux From scratch](http://www.linuxfromscratch.org/lfs/view/stable/) - How to create a usable linux-based system
+* [Booting linux on EFI](http://lwn.net/Articles/632528/) - How a modern linux system boots up
 * [Intel ABI](http://www.x86-64.org/documentation/abi.pdf) - Documentation on how low-level machine code modules interact with each other and the operating system, in the absence of any higher-level structures or protocols. Extremely complete at the expense of conciseness or being very pleasant to read, but you ought to skim the sections that make sense to you. Great info, actually explains what is going on, will familiarize you with how to read disassembly.  
 * [Calling conventions](http://www.agner.org/optimize/calling_conventions.pdf) - How functions are called and organized on different platforms and compilers
 * [Sysenter Internals](http://resources.infosecinstitute.com/the-sysenter-instruction-internals) - System calls on Windows
