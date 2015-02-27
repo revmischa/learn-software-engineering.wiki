@@ -8,7 +8,7 @@ The internet is a global network of devices that implement a protocol known as t
 * Protocol: specifies format of the inner payload envelope, usually TCP, UDP or ICMP (ping).
 * Payload: the contents of the envelope.
 
-![IPv4 header](http://www.erg.abdn.ac.uk/~gorry/eg3561/images/ip-header.gif)
+![IPv4 header](http://www.cisco.com/c/dam/en/us/support/docs/ip/generic-routing-encapsulation-gre/25885-pmtud-ipfrag-01.gif)
 
 There are two versions of IP in use, IPv4 and IPv6. The main difference is that IPv6 is new and has support for longer addresses (since we've run out of IPv4 addresses), but is not widely supported yet.  
 IP addresses are managed hierarchically, with the [IANA](http://www.iana.org/) (Internet Assigned Numbers Authority) at the top. IANA allocates ranges of IP addresses to various regional authorities such as [ARIN](http://arin.net) (American Registry for Internet Numbers), which then allocates smaller ranges to ISPs in the region. The ISPs then allocate them to businesses and residential customers.
