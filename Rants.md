@@ -1,7 +1,7 @@
-<iframe width="420" height="315" src="https://www.youtube.com/embed/UORGPjmxcb4" frameborder="0" allowfullscreen></iframe>
 
 ### Rants
 * [Programming Sucks](http://stilldrinking.org/programming-sucks) - Humorous description of programming in general, for the layman
+* [MDE Your Dad On Computers](https://www.youtube.com/embed/UORGPjmxcb4) - Your dad
 * [Larry Ellison (CEO of Oracle) on cloud computing](http://youtu.be/rmrxN3GWHpM?t=45m17s) - I watch this daily to give me strength
 * [How to write unmaintainable code](http://thc.org/root/phun/unmaintain.html) - Learn how to not write code, or how to write code if you are a sociopath
 * [The UNIX hater's handbook](http://web.mit.edu/~simsong/www/ugh.pdf) - Hilarious book on retarded UNIX shit. A bit dated, but mostly still relevant
