@@ -4,7 +4,7 @@ Creating software is a discipline with many facets and areas of specialization. 
 Read this stuff first, so you have some idea of what your code is actually *doing*. This information is not directly applicable, but is important for a solid understanding of the connection between the abstract concepts you deal with and the underlying technology you are manipulating.
 * [How computers work](https://gist.github.com/746263)
 * [How the internet works](How The Internet Works)
-* [How a software program works](HowSoftwareWorks) - Coming soon
+* [What is code?](http://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/)
 * [Algorithms and data structures](http://interactivepython.org/courselib/static/pythonds/index.html)
 * [Getting started professionally](http://blog.pamelafox.org/2012/11/proving-your-worth-as-self-taught.html)
 
