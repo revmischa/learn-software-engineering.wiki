@@ -11,6 +11,7 @@ Every programmer should at least be familiar with C. It's the lingua franca of s
 * [Pointer fun with Binky](http://www.cs.stanford.edu/cslibrary/PointerFunCBig.avi) - Pointers are always a confusing subject for beginners, so our clay pal Binky explains them in a handy video.
 * [Introduction to C (Stanford Computer Science)](http://www.youtube.com/course?list=EC9D558D49CA734A02) - A fantastic introduction to C through assembly and memory management.
 * [History of C](http://cm.bell-labs.com/cm/cs/who/dmr/chist.html) - History of C by Dennis Ritchie
+* You can do object-oriented programming in C. Here's how the Linux kernel does it: [part 1](https://lwn.net/Articles/444910/) [part 2](https://lwn.net/Articles/446317/)
 
 ### Stanford CS Course
 Stanford has a fantastic free online course on youtube covering basic computer science concepts. http://www.youtube.com/course?list=EC9D558D49CA734A02  
