@@ -7,7 +7,6 @@ There is a huge amount of existing tools and ideas which modern software is buil
 * [How linkers work](http://www.airs.com/blog/archives/38) - strongly recommended reading. (Try incrementing the URL to find the rest of the guide.)
 * [How to implement a programming language, the modern way](http://www.stephendiehl.com/llvm/) - Implementing Haskell in LLVM, details how to create a frontend to a new language in a compiler. Highly important stuff to know about, even if you aren't planning on doing so yourself.
 * [Data science and machine learning resources](http://conductrics.com/data-science-resources/) - Info on various data analysis topics
-* [Introduction to databases](http://code.google.com/edu/tools101/mysql.html) - MySQL basics.
 * [An example of a well-constructed C library](https://git.kernel.org/?p=linux/kernel/git/kay/libabc.git;a=tree) - How to properly distribute a C library.
 * [The architecture of open source applications](http://www.aosabook.org/en/) - See how lots of different large programs are structured, with lots of commentary. Highly illuminating.
 * [Perl/C mechanics](http://world.std.com/~swmcd/steven/perl/pm/xs/modules/modules.html) - One of the most interesting bits of documentation I've ever read. Explains in concrete details how C and Perl work together.
