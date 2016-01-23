@@ -35,6 +35,10 @@ JavaScript is actually a pretty decent programming language that has evolved con
 * [Node.js for beginners](http://www.nodebeginner.org/#javascript-and-nodejs) - node.js is a way to create powerful applications and webapps using JavaScript. It is fairly hip at the moment.
 * [Airbnb JS style guide](https://github.com/airbnb/javascript) - write beautiful JavaScript code.
 
+### Swift
+A new language introduced by Apple for OSX and iOS development. The libraries used are the same as Objective-C but the language is cleaner and designed from the ground up for their platforms.
+* [Apple developer resources](https://developer.apple.com/library/ios/documentation/Swift/Conceptual/Swift_Programming_Language/index.html#//apple_ref/doc/uid/TP40014097-CH3-ID0)
+
 ### Assembly
 Assembly is the least practical but most important language to be familiar with, because it is eventually what all higher-level programs end up as. You do not need to be good at writing assembly, but it is extremely important to have a basic familiarity with the concepts.
 * [Introduction to modern Intel assembly by some random dude](http://hackeradam17.com/2014/03/18/an-introduction-to-x86_64-assembly-language/)
