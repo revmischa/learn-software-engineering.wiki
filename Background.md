@@ -7,6 +7,7 @@ Read this stuff first, so you have some idea of what your code is actually *doin
 * [What is code?](http://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/)
 * [Algorithms and data structures](http://interactivepython.org/courselib/static/pythonds/index.html)
 * [Getting started professionally](http://blog.pamelafox.org/2012/11/proving-your-worth-as-self-taught.html)
+* [What you won't learn in school](https://www.netmeister.org/blog/semper-ubi-sub-ubi.html)
 
 ### Linux
 You should probably be using linux for development. Most open-source software is designed for a UNIX-like environment (Linux, Mac OS X, BSD) and virtually all hosting is done on linux. Yes some people are still using windows but we're going to pretend they don't exist. 
