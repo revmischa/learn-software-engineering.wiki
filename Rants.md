@@ -1,5 +1,6 @@
 
 ### Rants
+* [POSIX Is A Joke](https://spiegelmock.com/2015/01/23/fixing-a-typo-the-hard-way-unix-standards-style/) - Exposing the worthless cretins in charge of the really important POSIX standard.  
 * [Programming Sucks](http://stilldrinking.org/programming-sucks) - Humorous description of programming in general, for the layman
 * [MDE Your Dad On Computers](https://www.youtube.com/embed/UORGPjmxcb4) - Your dad
 * [Larry Ellison (CEO of Oracle) on cloud computing](http://youtu.be/rmrxN3GWHpM?t=45m17s) - I watch this daily to give me strength
