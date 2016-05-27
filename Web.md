@@ -1,5 +1,5 @@
 ### Web
-* [How web requests and HTTP work](https://github.com/lyzidiamond/explains/blob/master/how-the-internet-works.md)
+* [How web requests and HTTP work](https://github.com/lyzidiamond/explains/blob/master/how-the-internet-works.md) details you should know about the mechanisms of the web.
 * [How web browsers work](http://www.html5rocks.com/en/tutorials/internals/howbrowserswork/?ModPagespeed=noscript)
 * [Twitter bootstrap](http://twitter.github.com/bootstrap/) - CSS framework from twitter. Helpful set of common style rules and widgets.
 * [Getting started with jQuery](http://docs.jquery.com/Tutorials:Getting_Started_with_jQuery) - jQuery is very helpful and really not that complicated once you get the hang of CSS.
