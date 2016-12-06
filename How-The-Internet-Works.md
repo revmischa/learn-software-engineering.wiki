@@ -20,7 +20,7 @@ The outer layer is the physical layer, which is the term given to the hardware a
 * Destination MAC address
 * Type (IPv4/IPv6/ARP/RARP)
 * CRC (cyclic redundancy check, to verify that the data was uncorrupted in transit)
-![frame header](http://blogs.msdn.com/cfs-filesystemfile.ashx/__key/communityserver-components-postattachments/00-00-60-73-31/ethernet_5F00_frame.gif)
+![frame header](http://cs.uccs.edu/~cs522/msgformat/hw1_ht1.gif)
 
 A MAC (media access control) address is similar to an IP address, but it is used for routing frames between hardware devices. Every ethernet interface has a unique MAC address burned into it, the idea being that each device on a local network can identify itself for purposes of sending frames between each other.  
 
