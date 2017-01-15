@@ -29,9 +29,9 @@ Python is a modern and straightforward programming language designed to remove a
 
 ### JavaScript
 JavaScript is actually a pretty decent programming language that has evolved considerably. It's used both for making cool programs to run in web pages, as well as backend web application development (node.js).
-* [Introduction to JavaScript](http://eloquentjavascript.net/contents.html) - JavaScript for absolute beginners.
-* [Learning JS resources](http://femgineer.com/2013/01/learning-javascript-resources-for-future-js-ninjas/) - Resources on getting started with JavaScript and frontend design/engineering.
+* [Introduction to JavaScript](http://eloquentjavascript.net/) - JavaScript for absolute beginners.
 * [JavaScript for cats](http://jsforcats.com/) - JavaScript for cats, and people who want a friendly introduction to programming.
+* [Learning JS resources](http://femgineer.com/2013/01/learning-javascript-resources-for-future-js-ninjas/) - Resources on getting started with JavaScript and frontend design/engineering.
 * [Node.js for beginners](http://www.nodebeginner.org/#javascript-and-nodejs) - node.js is a way to create powerful applications and webapps using JavaScript. It is fairly hip at the moment.
 * [Airbnb JS style guide](https://github.com/airbnb/javascript) - write beautiful JavaScript code.
 
