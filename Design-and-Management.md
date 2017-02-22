@@ -6,10 +6,11 @@ Here are resources for programmers and project managers alike for knowing when t
 
 ### AntiPatterns
 Antipatterns are the inverse of *Design Patterns* and *Managerial Procedures*. Where no thought for design is in play, antipatterns emerge and introduce entropy into your project.
+* [The Big Ball Of Mud](http://www.laputan.org/mud/) A very thoughtful description of how code turns into something unmanageable and how to avoid very common traps.  
 * http://en.wikipedia.org/wiki/Anti-pattern a comprehensive list of antipatterns and some info about them.
 * [Technical debt](http://en.wikipedia.org/wiki/Technical_debt) is one of the many consequences of letting antipatterns roam free.
 * Book: [AntiPatterns: Refactoring Software, Architectures, and Projects in Crisis](http://www.amazon.com/AntiPatterns-Refactoring-Software-Architectures-Projects/dp/0471197130) is a quick read, and goes into detail about the topics listed in the Wikipedia link above. It's an excellent complement to the Gang of Four's book.
-* Book: The Gang of Four's [Design Patterns](http://en.wikipedia.org/wiki/Design_Patterns) is a tedious read and goes into painstakingly intimate detail of abstract design concepts. If you are a programmer you must read this exactly once.
+* Book: The Gang of Four's [Design Patterns](http://en.wikipedia.org/wiki/Design_Patterns) is a tedious read and goes into painstakingly intimate detail of abstract design concepts. If you want to learn about useful abstractions you ought to read this (exactly once).
 
 ### Stories
 * http://www.teehanlax.com/story/medium/
