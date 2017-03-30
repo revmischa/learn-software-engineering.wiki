@@ -22,7 +22,7 @@ I've set up a shared linux virtual machine you can use to play around with. It u
   * You can [use PuTTY](http://stackoverflow.com/a/12789512)
   * Or the [Git command-line tools](http://git-scm.com/downloads) (not GitHub) will provide one. You must configure your environment to look for it: http://stackoverflow.com/a/13482763
 * Once you're logged in to your vagrant VM, you should see the prompt: `-bash-4.1$`. Now you've got a shell open on a linux machine.
-* [Learn the command-line](http://learncodethehardway.org/cli/book/cli-crash-course.html) - This is non-optional. Learn it.
+* [Learn the command-line](https://learnpythonthehardway.org/book/appendixa.html) - This is non-optional. Learn it.
 
 ### Computing from the Bottom Up
 http://www.bottomupcs.com/ - An amazing resource covering the entire underlying system of computing for beginners. Goes from the lowest-level simple pieces up to more complex, explaining each layer of abstraction. A perfect way to get a proper feel for the way computer systems are put together. Written in plain English for people that know nothing about how software works.
