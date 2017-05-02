@@ -1,4 +1,7 @@
 When you are learning to program, the most useful thing to have is a goal that you are trying to accomplish.  
+
+[There are many boilerplates](http://www.boilrplate.com/) that you can use as starting points for new projects. It's always a good idea to check out how other people organize projects in different languages and environments to get an idea of the paradigms and patterns used.
+
 If you can't think of anything you want to build, here are some project suggestions.
 
 ### Compile and run a basic C program
