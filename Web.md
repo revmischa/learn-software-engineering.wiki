@@ -2,9 +2,7 @@
 * [How web requests and HTTP work](https://github.com/lyzidiamond/explains/blob/master/how-the-internet-works.md) details you should know about the mechanisms of the web.
 * [How web browsers work](http://www.html5rocks.com/en/tutorials/internals/howbrowserswork/?ModPagespeed=noscript)
 * [Twitter bootstrap](http://twitter.github.com/bootstrap/) - CSS framework from twitter. Helpful set of common style rules and widgets.
-* [Getting started with jQuery](http://docs.jquery.com/Tutorials:Getting_Started_with_jQuery) - jQuery is very helpful and really not that complicated once you get the hang of CSS.
 * [Recent articles on web design](http://www.alistapart.com/articles/summer-reading-issue/)
-* [jQuery mobile](http://jquerymobile.com/) - Toolkit for building spiffy apps with a focus on mobile compatibility.
 * [Chrome HTML validator plugin](https://chrome.google.com/webstore/detail/validity/bbicmjjbohdfglopkidebfccilipgeif) - If you aren't using this all the goddamn time you are a fuckup.
 * [Google webfonts](http://www.google.com/webfonts) - Lots of cool fonts you can embed in your website.
 * [DOM reference](https://developer.mozilla.org/en-US/docs/Gecko_DOM_Reference) - JavaScript reference for manipulating the DOM. Bookmark this.
