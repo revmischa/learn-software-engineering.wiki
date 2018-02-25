@@ -3,7 +3,7 @@
 A common question is "what language should I learn?" This is akin to asking "I want to get into construction, should I learn to use a hammer or a drill?" If you want to specialize in putting nails in things hammer is probably a better route, but really you should focus on how things in a building fit together and the different tools available to you.
 
 Contrary to popular belief, programming languages are not everything. They all do more or less the same thing, and most of the popular ones are derived from C and have very similar syntax and constructs. Knowing a particular language is far less important than knowing the common concepts and vocabulary used to describe how all languages work, so that you can learn new ones as they become fashionable, useful to your project, or are just interesting to you.  
-That said, there are many times when a particular language is the right tool for the job. If you want to do iPhone development, you should concentrate on Objective-C or Swift. Perl isn't really on the list of good choices.  
+That said, there are many times when a particular language is the right tool for the job. If you want to do iPhone development, you should concentrate on Swift. JavaScript is suited for web stuff. Perl isn't really on the list of good choices.  
 At the very least try doing a few tutorials of different languages and take note of the commonalities and differences between them. This is much more valuable than deciding "I am going to be a python programmer" or shackling yourself to a particular language.
 
 ### C
@@ -35,8 +35,12 @@ JavaScript is actually a pretty decent programming language that has evolved con
 * [Node.js for beginners](http://www.nodebeginner.org/#javascript-and-nodejs) - node.js is a way to create powerful applications and webapps using JavaScript. It is fairly hip at the moment.
 * [Airbnb JS style guide](https://github.com/airbnb/javascript) - write beautiful JavaScript code.
 
+### Go
+Go is one of the most interesting and well thought-out modern languages to come along lately. It's backed by Google though it is a project run by the open-source community.
+* [Tour of Go](http://tour.golang.org/)
+
 ### Swift
-A new language introduced by Apple for OSX and iOS development. The libraries used are the same as Objective-C but the language is cleaner and designed from the ground up for their platforms.
+A language introduced by Apple for OSX and iOS development. The libraries used are the same as Objective-C but the language is cleaner and designed from the ground up for their platforms.
 * [Apple developer resources](https://developer.apple.com/library/ios/documentation/Swift/Conceptual/Swift_Programming_Language/index.html#//apple_ref/doc/uid/TP40014097-CH3-ID0)
 
 ### Assembly
@@ -47,17 +51,6 @@ Assembly is the least practical but most important language to be familiar with,
 ### Haskell
 * [Learn you a haskell for great good](http://learnyouahaskell.com/chapters) - This is a fun and painless intro into a "functional" programming language, haskell. Take a little time to fuck with the guided tutorial, and you'll be a better person for it.
 * [Real world haskell](http://book.realworldhaskell.org/read)
-
-### Perl
-Perl is a rather old programming language originally developed for parsing text and automating tasks, but it has grown into a quite powerful and respectable environment. It has a bad rap because it used to be used heavily before it had matured and proper coding standards were developed, which makes old-timers hate on it because they associate it with poorly-written unreadable programs.  
-Besides being fast, powerful and flexible, it has one of the biggest communities of user-contributed modules ([CPAN](https://metacpan.org/)). CPAN is a massive repository of incredibly useful pre-written code that you can glue together to make anything you want in a shockingly short amount of time.  
-The official perl motto is "there is more than one way to do it". It has a steeper learning curve than most scripting languages, but it can pay off enormously.
-* [Beginning perl](http://ofps.oreilly.com/titles/9781118013847/whatapostrophes_perlquestion_mark.html)
-* [Catalyst tutorial](https://metacpan.org/module/Catalyst::Manual::Tutorial::01_Intro) - Intro to building web applications
-
-### Go
-Go is one of the most interesting and well thought-out modern languages to come along lately. It's backed by Google though it is a project run by the open-source community.
-* [Tour of Go](http://tour.golang.org/)
 
 ### PHP
 PHP does one thing and it does it sorta well: building small-scale web applications.
