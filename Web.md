@@ -1,6 +1,7 @@
 ### Web
 * [How web requests and HTTP work](https://github.com/lyzidiamond/explains/blob/master/how-the-internet-works.md) details you should know about the mechanisms of the web.
 * [How web browsers work](http://www.html5rocks.com/en/tutorials/internals/howbrowserswork/?ModPagespeed=noscript)
+* [React web framework](https://reactjs.org/) - The currently trendy and popular JavaScript framework changes every few months. This is a recent one. Frameworks are handy for writing more complex web interfaces.
 * [Twitter bootstrap](http://twitter.github.com/bootstrap/) - CSS framework from twitter. Helpful set of common style rules and widgets.
 * [Recent articles on web design](http://www.alistapart.com/articles/summer-reading-issue/)
 * [Chrome HTML validator plugin](https://chrome.google.com/webstore/detail/validity/bbicmjjbohdfglopkidebfccilipgeif) - If you aren't using this all the goddamn time you are a fuckup.
