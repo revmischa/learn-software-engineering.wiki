@@ -23,7 +23,6 @@ If you can't think of anything you want to build, here are some project suggesti
 * Apply styling with CSS
 * Include the [Bootstrap](http://getbootstrap.com/getting-started/#template) framework
 * Add some [JavaScript](http://jsforcats.com/)
-* [Learn jQuery](http://learn.jquery.com/using-jquery-core/)
 
 ### Configure a Webserver
 * [Install nginx](http://nginx.org/en/docs/beginners_guide.html) on your linux vagrant VM
@@ -37,6 +36,3 @@ If you can't think of anything you want to build, here are some project suggesti
 * Watch HTTP requests with Wireshark
 * Configure linux to be a router
 * Set up a DNS server
-
-### Contribute to a project
-* [dancar](https://github.com/revmischa/dancar) - We're all learning how to build a modern service-based application with this example project. Come help out.
