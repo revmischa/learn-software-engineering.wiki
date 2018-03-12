@@ -18,7 +18,7 @@ If you can't think of anything you want to build, here are some project suggesti
 * Write an [IRC bot](http://newcoder.io/~drafts/networks/intro/) to sit in a Slack channel and respond to commands ([Slack IRC gateway info](https://slack.zendesk.com/hc/en-us/articles/201727913-Connecting-to-Slack-over-IRC-and-XMPP))
 * Do the [flask tutorial](http://flask.pocoo.org/docs/0.10/tutorial/) - shows you how to create a basic web application, step by step.
 
-### Create a webpage
+### Web development
 * Learn how to create an [HTML skeleton](http://www.hongkiat.com/blog/building-html5-css-webpages/)
 * [Learn more about web development](Web)
 
