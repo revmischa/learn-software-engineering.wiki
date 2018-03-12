@@ -20,9 +20,7 @@ If you can't think of anything you want to build, here are some project suggesti
 
 ### Create a webpage
 * Learn how to create an [HTML skeleton](http://www.hongkiat.com/blog/building-html5-css-webpages/)
-* Apply styling with CSS
-* Include the [Bootstrap](http://getbootstrap.com/getting-started/#template) framework
-* Add some [JavaScript](http://jsforcats.com/)
+* [Learn more about web development](Web)
 
 ### Configure a Webserver
 * [Install nginx](http://nginx.org/en/docs/beginners_guide.html) on your linux vagrant VM
