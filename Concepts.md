@@ -1,5 +1,6 @@
 ### Conceptual Overviews
 There is a huge amount of existing tools and ideas which modern software is built on. You would do well to dig deeper into some of these.
+* [The 12-factor application](https://12factor.net/) - best practices for building modern SaaS or web applications
 * [Writing an OS in baby steps](http://tutorialsbynick.com/writing-an-os-baby-steps/) - explains the basics of operating systems.
 * [An intro to modern OpenGL](http://duriansoftware.com/joe/An-intro-to-modern-OpenGL.-Table-of-Contents.html) - This explains how modern 3d graphics work
 * [Intro to digital video](https://github.com/leandromoreira/digital_video_introduction)
