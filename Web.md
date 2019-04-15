@@ -1,6 +1,6 @@
 ### Web
 * [How web requests and HTTP work](https://github.com/lyzidiamond/explains/blob/master/how-the-internet-works.md) details you should know about the mechanisms of the web.
-* [The 2019 Frontend Developer Handbook] (free! great read)
+* [The 2019 Frontend Developer Handbook](https://frontendmasters.com/books/front-end-handbook/2019/#2) (free! great read)
 * [How web browsers work](http://www.html5rocks.com/en/tutorials/internals/howbrowserswork/?ModPagespeed=noscript)
 * [React web framework](https://reactjs.org/) - The currently trendy and popular JavaScript framework changes every few months. This is a recent one. Frameworks are handy for writing more complex web interfaces.
 * [Twitter bootstrap](http://twitter.github.com/bootstrap/) - CSS framework from twitter. Helpful set of common style rules and widgets.
