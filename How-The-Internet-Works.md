@@ -48,7 +48,7 @@ When you load up google.com in your web browser this is what your computer does:
 
 ![TCP header](http://www.insecure.in/images/TCP-Header.png)
 
-Aside from letting you create persistant connections between machines, TCP also does its best to guarantee delivery of packets. If a suitable reply from the destination is not received when a packet is sent, it will be automatically retransmitted.  
+Aside from letting you create persistent connections between machines, TCP also does its best to guarantee delivery of packets. If a suitable reply from the destination is not received when a packet is sent, it will be automatically retransmitted.  
 
 UDP is similar in that it allows datagrams to be sent to a particular port, but it does not have the overhead of connection handshaking or retransmission, which makes it more efficient but less reliable. It is mostly used for real-time applications where data loss is not a major concern, such as IP telephony, audio or video streaming, and video games.  
 
