@@ -1,5 +1,3 @@
-Newbies: [click here](Quickstart) to get started.
-
 1. [Introduction](wiki/The-Rundown) - The rundown
 1. [Background](wiki/Background) - Basic literacy
 1. [Projects](wiki/Projects) - Set some goals
