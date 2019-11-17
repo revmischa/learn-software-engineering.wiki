@@ -56,5 +56,4 @@ UDP is similar in that it allows datagrams to be sent to a particular port, but 
 The domain name system is used to translate domain names into IP addresses. See this [helpful illustration](https://encyclopediadramatica.se/DNS_Comic/Original) for more details.
 
 ### OSI layers
-A more technical term for the various envelopes encapsulating data packets is the Open System Interconnection model.  
-![OSI layers](http://christodonte.com/wp-content/uploads/2008/11/osimodel.gif)
+A more technical term for the various envelopes encapsulating data packets is the [Open System Interconnection model](https://en.wikipedia.org/wiki/OSI_model).  
