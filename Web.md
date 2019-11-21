@@ -13,3 +13,4 @@
 * [Pyramid, a python web framework](http://docs.pylonsproject.org/projects/pyramid/en/1.4-branch/index.html)
 * [WebGL tutorial, for doing 3d graphics with JavaScript](http://learningwebgl.com/blog/?p=28)
 * [Web Components and good CSS design](www.youtube.com%2Fwatch%3Fv%3DQHxrr6Q82yI&v=3)
+* [Writing a WebAssembly compiler in TypeScript](https://www.youtube.com/watch?v=awe7swqFOOw) - Very friendly walkthrough explaining the basics of WebAssembly in a practical format.
