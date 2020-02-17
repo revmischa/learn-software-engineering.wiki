@@ -1,9 +1,7 @@
 ### Conceptual Overviews
 There is a huge amount of existing tools and ideas which modern software is built on. You would do well to dig deeper into some of these.
 * [The 12-factor application](https://12factor.net/) - best practices for building modern SaaS or web applications
-* [Writing an OS in baby steps](http://tutorialsbynick.com/writing-an-os-baby-steps/) - explains the basics of operating systems.
-* [An intro to modern OpenGL](http://duriansoftware.com/joe/An-intro-to-modern-OpenGL.-Table-of-Contents.html) - This explains how modern 3d graphics work
-* [Intro to digital video](https://github.com/leandromoreira/digital_video_introduction)
+* [The art of command line](https://github.com/jlevy/the-art-of-command-line) - one page with lots of explanations of how to use the command line, in many languages.
 * [A visual guide to version control](http://betterexplained.com/articles/a-visual-guide-to-version-control/), [Why you should use rebase](http://randyfay.com/content/rebase-workflow-git) - Source code management (aka version control) is the highly necessary process of tracking changes to a codebase over time
 * [The SQL Zoo](http://sqlzoo.net/) - SQL the language used for interacting with databases. Databases are actually way cooler than you might think, and really fucking useful
 * [How to fake a database design](http://blogs.perl.org/users/ovid/2013/07/how-to-fake-database-design.html) - Basics of designing a sane database schema
@@ -22,3 +20,6 @@ There is a huge amount of existing tools and ideas which modern software is buil
 * [Sysenter Internals](http://resources.infosecinstitute.com/the-sysenter-instruction-internals) - System calls on Windows
 * [Networking course](https://learningportal.juniper.net/juniper/user_activity_info.aspx?id=769)
 * [Machine learning lectures](http://www.cs.cmu.edu/~tom/10701_sp11/lectures.shtml) - Carnegie Mellon course on machine learning, very enlightening and useful.
+* [Writing an OS in baby steps](http://tutorialsbynick.com/writing-an-os-baby-steps/) - explains the basics of operating systems.
+* [An intro to modern OpenGL](http://duriansoftware.com/joe/An-intro-to-modern-OpenGL.-Table-of-Contents.html) - This explains how modern 3d graphics work
+* [Intro to digital video](https://github.com/leandromoreira/digital_video_introduction)
