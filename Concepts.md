@@ -23,3 +23,4 @@ There is a huge amount of existing tools and ideas which modern software is buil
 * [Writing an OS in baby steps](http://tutorialsbynick.com/writing-an-os-baby-steps/) - explains the basics of operating systems.
 * [An intro to modern OpenGL](http://duriansoftware.com/joe/An-intro-to-modern-OpenGL.-Table-of-Contents.html) - This explains how modern 3d graphics work
 * [Intro to digital video](https://github.com/leandromoreira/digital_video_introduction)
+* [Introduction to Malware Analysis and Reverse Engineering](https://class.malware.re/) - free course materials about reverse engineering, from Univ. of Chicago
