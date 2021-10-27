@@ -9,6 +9,9 @@ Read this stuff first, so you have some idea of what your code is actually *doin
 * [Getting started professionally](http://blog.pamelafox.org/2012/11/proving-your-worth-as-self-taught.html)
 * [What you won't learn in school](https://www.netmeister.org/blog/semper-ubi-sub-ubi.html)
 
+### Computer Science
+If you have enough time and desire, there is an entire "open source" computer science curriculum where you can learn with other people, ask questions, and learn the same exact materials that any university computer science student would learn. Visit https://github.com/ossu/computer-science.
+
 ### Linux
 You should probably be using a UNIX-style system for development. In practice this means OSX or Linux, although now Windows supports running Linux [relatively seamlessly on top](https://docs.microsoft.com/en-us/windows/wsl/install-win10). Most open-source software is designed for a UNIX-like environment and virtually all hosting is done on linux. 
 * [Learn the command-line](https://learnpythonthehardway.org/book/appendixa.html) - This is non-optional.  
