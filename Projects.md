@@ -34,3 +34,10 @@ If you can't think of anything you want to build, here are some project suggesti
 * Watch HTTP requests with Wireshark
 * Configure linux to be a router
 * Set up a DNS server
+
+
+## Contribute to open source
+
+A terrific way to learn at your own pace, contribute to the community, and burnish your credentials, making you much more attractive to potential employers.
+
+Check out [Up For Grabs](https://up-for-grabs.net/) to find a large selection of open-source projects looking for new contributors. You don't need to know anything or even be technical to contribute to a project.
