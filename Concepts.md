@@ -10,9 +10,8 @@ There is a huge amount of existing tools and ideas which modern software is buil
 * [Data science and machine learning resources](http://conductrics.com/data-science-resources/) - Info on various data analysis topics
 * [An example of a well-constructed C library](https://git.kernel.org/?p=linux/kernel/git/kay/libabc.git;a=tree) - How to properly distribute a C library.
 * [The architecture of open source applications](http://www.aosabook.org/en/) - See how lots of different large programs are structured, with lots of commentary. Highly illuminating.
-* [Perl/C mechanics](http://world.std.com/~swmcd/steven/perl/pm/xs/concepts.html) - One of the most interesting bits of documentation I've ever read. Explains in concrete details how C and Perl work together. Very much worth reading even if you don't care about Perl.
 * [Node.js background](http://debuggable.com/posts/understanding-node-js:4bd98440-45e4-4a9a-8ef7-0f7ecbdd56cb)
-* [Dependency injecetion](http://martinfowler.com/articles/injection.html)
+* [Dependency injection](http://martinfowler.com/articles/injection.html)
 * [Linux From scratch](http://www.linuxfromscratch.org/lfs/view/stable/) - How to create a usable linux-based system
 * [Booting linux on EFI](http://lwn.net/Articles/632528/) - How a modern linux system boots up
 * [Intel ABI](http://www.x86-64.org/documentation/abi.pdf) - Documentation on how low-level machine code modules interact with each other and the operating system, in the absence of any higher-level structures or protocols. Extremely complete at the expense of conciseness or being very pleasant to read, but you ought to skim the sections that make sense to you. Great info, actually explains what is going on, will familiarize you with how to read disassembly.  
